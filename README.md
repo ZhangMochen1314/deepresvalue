@@ -26,7 +26,9 @@
 
 **深度研值**是面向全学科科研工作者的 **AI for Science 科研 AI Agent SaaS 平台**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
 
-平台由 **129 位科研专家**协同驱动；桌面端接入 **Stata、Zotero** 等本机科研插件，并作为面向科研工具链的 **原生 AI coding agent**，可以直接为 **Stata、R** 等本机环境编写、运行、调试代码并交付结果。
+Guided by **129 Research Experts**, the desktop client connects to a broad local plugin ecosystem — **Stata, Zotero, SPSS, MATLAB, Origin, Word, Excel, WPS, Obsidian, WJX (问卷星), Tencent Survey, Baidu Netdisk, Figma, Photoshop and Illustrator** — and works as a **native AI coding agent for research toolchains**, writing, running and debugging code directly in local **Stata, R** and other environments.
+
+平台由 **129 位科研专家**协同驱动；桌面端接入 **Stata、Zotero、SPSS、MATLAB、Origin、Word、Excel、WPS、Obsidian、问卷星、腾讯问卷、百度网盘、Figma、Photoshop、Illustrator** 等科研与本机应用插件，并作为面向科研工具链的 **原生 AI coding agent**，可以直接为 **Stata、R** 等本机环境编写、运行、调试代码并交付结果。
 
 ---
 
@@ -80,7 +82,7 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 - Every reasoning step, code execution, and data transformation is **fully traceable** and auditable
 - All research data built-in, the Agent calls data sources autonomously
 
-> **129 位科研专家**（129 Research Experts）围绕各自学科指导 Agent 完成专业工作流，每位专家都封装了该领域的专业方法、工作流与工具。Agent 在专家指导下实时写码并执行：云端覆盖 Python / R / MATLAB-Octave / SPICE；桌面端进一步成为 **Stata、R 等科研工具链的原生 AI coding agent**，接入 **Stata、Zotero** 等本机插件，在本机直接运行与迭代。
+> **129 位科研专家**（129 Research Experts）围绕各自学科指导 Agent 完成专业工作流，每位专家都封装了该领域的专业方法、工作流与工具。Agent 在专家指导下实时写码并执行：云端覆盖 Python / R / MATLAB-Octave / SPICE；桌面端进一步成为 **Stata、R 等科研工具链的原生 AI coding agent**，接入 **Stata、Zotero、SPSS、MATLAB、Origin、Word、Excel、WPS、Obsidian、问卷星、腾讯问卷、百度网盘、Figma、Photoshop、Illustrator** 等本机科研与应用插件，在本机直接运行与迭代。
 
 ---
 
@@ -124,7 +126,9 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**（处理本机文件、调用本机软件、
 使用本机环境变量），权限分成「只读 / 工作区读写 / 完全访问」三档，可随时取消。
 
-桌面端接入 **Stata、Zotero** 等科研插件，并可作为 **Stata、R 等工具链的原生 AI coding agent**：直接在本机编写、运行、调试代码，操作已安装的科研软件并读取结果，而不只是给出一段需要你手动复制的代码。
+桌面端的本机插件生态既有 **Stata、Zotero** 等内置直连，也支持按需装配 **SPSS、MATLAB、Origin、Word、Excel、WPS、Obsidian、问卷星、腾讯问卷、百度网盘、Figma、Photoshop、Illustrator** 等推荐应用；部分插件需要本机已安装并授权对应软件，具体可用列表以设置页「本机应用」显示为准。
+
+它同时可作为 **Stata、R 等工具链的原生 AI coding agent**：直接在本机编写、运行、调试代码，操作已安装的科研软件并读取结果，而不只是给出一段需要你手动复制的代码。
 
 <p align="center">
   <a href="docs/desktop/README.md"><strong>桌面端文档</strong></a>
