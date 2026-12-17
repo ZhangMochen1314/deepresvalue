@@ -1,7 +1,7 @@
 # DeepResValue — Full Documentation
 # DeepResValue
 
-> DeepResValue (深度研值) — AI Research Assistant Agent SaaS for all academic disciplines. 129 Research Experts, four compute kernels (Python, R, MATLAB/Octave, SPICE-ngspice), Word + LaTeX typesetting, MCP connectors, BYOK model support. Covers frontier methods including spatial econometrics (SAR/SEM/SDM), advanced econometrics (GMM/DID/IV/RDD), bioinformatics (genomics/transcriptomics/proteomics), CAD/engineering analysis, Bayesian statistics (MCMC/Stan/PyMC), machine learning & AI (deep learning/NLP/SHAP), structural equation modeling (SEM/CFA/IRT), epidemiology (meta-analysis/PSM/competing risks). Supports national competition scenarios: Mathematical Modeling (CUMCM/MCM-ICM), Challenge Cup, Innovation & Entrepreneurship. Single Chinese sentence drives the full research workflow with full traceability. "让科研回归本质，让工具服务于思想，让创造不被重复所困"
+> DeepResValue (深度研值) — AI Research Assistant Agent SaaS for all academic disciplines, guided by 129 Research Experts. The desktop client connects to research plugins such as Stata and Zotero and acts as a native AI coding agent for research toolchains — writing, running, debugging and iterating Stata, R and other local code on the user's own machine. Four cloud compute kernels (Python, R, MATLAB/Octave, SPICE-ngspice), Word + LaTeX typesetting, MCP connectors, BYOK model support. Covers frontier methods including spatial econometrics (SAR/SEM/SDM), advanced econometrics (GMM/DID/IV/RDD), bioinformatics (genomics/transcriptomics/proteomics), CAD/engineering analysis, Bayesian statistics (MCMC/Stan/PyMC), machine learning & AI (deep learning/NLP/SHAP), structural equation modeling (SEM/CFA/IRT), epidemiology (meta-analysis/PSM/competing risks). Supports national competition scenarios: Mathematical Modeling (CUMCM/MCM-ICM), Challenge Cup, Innovation & Entrepreneurship. Single Chinese sentence drives the full research workflow with full traceability. "让科研回归本质，让工具服务于思想，让创造不被重复所困"
 
 ## Notes
 
@@ -12,7 +12,7 @@
 - Dozens of MCP connectors integrated and continuously expanding
 - Covers frontier methods: spatial econometrics, advanced econometrics, bioinformatics, CAD analysis, Bayesian statistics, machine learning/AI, structural equation modeling, epidemiology
 - Supports national competitions: Mathematical Modeling (CUMCM/MCM-ICM), Challenge Cup, Innovation & Entrepreneurship
-- Optional desktop client for Windows 10/11 x64 and macOS 13+ Apple Silicon (arm64), with native window and opt-in local execution on the user's own machine. GitHub Releases host the unsigned 0.1.82 packages: Windows x64 zip (`DeepResValue-0.1.82-win64-unsigned.zip`), and the macOS **r2 rebuild** DMG (primary, `DeepResValue-0.1.82-macos-arm64-unsigned.dmg`) plus backup ZIP. Installers are never stored in this repository's git history. No auto-update. Verify SHA256 and completely uninstall older versions before installing; discard non-r2 macOS 0.1.82 packages. Intel Mac and Linux are not offered.
+- Optional desktop client for Windows 10/11 x64 and macOS 13+ Apple Silicon (arm64), with native window and opt-in local execution on the user's own machine. **Research plugins & native AI coding**: connects to local research plugins such as **Stata and Zotero**, and writes/runs/debugs **Stata, R** and other local code directly rather than only generating snippets. GitHub Releases host the unsigned 0.1.82 packages: Windows x64 zip (`DeepResValue-0.1.82-win64-unsigned.zip`), and the macOS **r2 rebuild** DMG (primary, `DeepResValue-0.1.82-macos-arm64-unsigned.dmg`) plus backup ZIP. Installers are never stored in this repository's git history. No auto-update. Verify SHA256 and completely uninstall older versions before installing; discard non-r2 macOS 0.1.82 packages. Intel Mac and Linux are not offered.
 - Architecture docs describe externally observable behavior only (surfaces, capabilities, execution model, data boundaries); no server-side implementation is published
 - Official website: https://deepresvalue.com/
 
@@ -5512,6 +5512,8 @@ shasum -a 256 DeepResValue-0.1.82-macos-arm64-unsigned.zip
 
 **深度研值**是面向全学科科研工作者的 **AI 科研助手 Agent SaaS**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
 
+平台由 **129 位科研专家**协同驱动；桌面端接入 **Stata、Zotero** 等本机科研插件，并作为面向科研工具链的 **原生 AI coding agent**，可以直接为 **Stata、R** 等本机环境编写、运行、调试代码并交付结果。
+
 ---
 
 ## Core Capabilities
@@ -5564,7 +5566,7 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 - Every reasoning step, code execution, and data transformation is **fully traceable** and auditable
 - All research data built-in, the Agent calls data sources autonomously
 
-> 129 Research Experts guide the Agent through domain-specific workflows. Each expert is a packaged combination of domain-specific professional workflows and tools. No research analysis method is out of reach — the Agent writes code in real time guided by specialized experts and executes in the cloud.
+> **129 位科研专家**（129 Research Experts）围绕各自学科指导 Agent 完成专业工作流，每位专家都封装了该领域的专业方法、工作流与工具。Agent 在专家指导下实时写码并执行：云端覆盖 Python / R / MATLAB-Octave / SPICE；桌面端进一步成为 **Stata、R 等科研工具链的原生 AI coding agent**，接入 **Stata、Zotero** 等本机插件，在本机直接运行与迭代。
 
 ---
 
@@ -5607,6 +5609,8 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 **可选的原生桌面客户端（Windows x64 / macOS Apple Silicon）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
 并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**（处理本机文件、调用本机软件、
 使用本机环境变量），权限分成「只读 / 工作区读写 / 完全访问」三档，可随时取消。
+
+桌面端接入 **Stata、Zotero** 等科研插件，并可作为 **Stata、R 等工具链的原生 AI coding agent**：直接在本机编写、运行、调试代码，操作已安装的科研软件并读取结果，而不只是给出一段需要你手动复制的代码。
 
 <p align="center">
   <a href="docs/desktop/README.md"><strong>桌面端文档</strong></a>

@@ -26,6 +26,8 @@
 
 **深度研值**是面向全学科科研工作者的 **AI 科研助手 Agent SaaS**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
 
+平台由 **129 位科研专家**协同驱动；桌面端接入 **Stata、Zotero** 等本机科研插件，并作为面向科研工具链的 **原生 AI coding agent**，可以直接为 **Stata、R** 等本机环境编写、运行、调试代码并交付结果。
+
 ---
 
 ## Core Capabilities
@@ -78,7 +80,7 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 - Every reasoning step, code execution, and data transformation is **fully traceable** and auditable
 - All research data built-in, the Agent calls data sources autonomously
 
-> 129 Research Experts guide the Agent through domain-specific workflows. Each expert is a packaged combination of domain-specific professional workflows and tools. No research analysis method is out of reach — the Agent writes code in real time guided by specialized experts and executes in the cloud.
+> **129 位科研专家**（129 Research Experts）围绕各自学科指导 Agent 完成专业工作流，每位专家都封装了该领域的专业方法、工作流与工具。Agent 在专家指导下实时写码并执行：云端覆盖 Python / R / MATLAB-Octave / SPICE；桌面端进一步成为 **Stata、R 等科研工具链的原生 AI coding agent**，接入 **Stata、Zotero** 等本机插件，在本机直接运行与迭代。
 
 ---
 
@@ -121,6 +123,8 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 **可选的原生桌面客户端（Windows x64 / macOS Apple Silicon）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
 并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**（处理本机文件、调用本机软件、
 使用本机环境变量），权限分成「只读 / 工作区读写 / 完全访问」三档，可随时取消。
+
+桌面端接入 **Stata、Zotero** 等科研插件，并可作为 **Stata、R 等工具链的原生 AI coding agent**：直接在本机编写、运行、调试代码，操作已安装的科研软件并读取结果，而不只是给出一段需要你手动复制的代码。
 
 <p align="center">
   <a href="docs/desktop/README.md"><strong>桌面端文档</strong></a>
