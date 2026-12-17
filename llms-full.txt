@@ -1,7 +1,7 @@
 # DeepResValue — Full Documentation
 # DeepResValue
 
-> DeepResValue (深度研值) — AI Research Assistant Agent SaaS for all academic disciplines, guided by 129 Research Experts. The desktop client connects to research plugins such as Stata and Zotero and acts as a native AI coding agent for research toolchains — writing, running, debugging and iterating Stata, R and other local code on the user's own machine. Four cloud compute kernels (Python, R, MATLAB/Octave, SPICE-ngspice), Word + LaTeX typesetting, MCP connectors, BYOK model support. Covers frontier methods including spatial econometrics (SAR/SEM/SDM), advanced econometrics (GMM/DID/IV/RDD), bioinformatics (genomics/transcriptomics/proteomics), CAD/engineering analysis, Bayesian statistics (MCMC/Stan/PyMC), machine learning & AI (deep learning/NLP/SHAP), structural equation modeling (SEM/CFA/IRT), epidemiology (meta-analysis/PSM/competing risks). Supports national competition scenarios: Mathematical Modeling (CUMCM/MCM-ICM), Challenge Cup, Innovation & Entrepreneurship. Single Chinese sentence drives the full research workflow with full traceability. "让科研回归本质，让工具服务于思想，让创造不被重复所困"
+> DeepResValue (深度研值) — AI for Science 科研 AI Agent SaaS 平台 (AI for Science research AI Agent SaaS platform) for all academic disciplines, guided by 129 Research Experts. The desktop client connects to research plugins such as Stata and Zotero and acts as a native AI coding agent for research toolchains — writing, running, debugging and iterating Stata, R and other local code on the user's own machine. Four cloud compute kernels (Python, R, MATLAB/Octave, SPICE-ngspice), Word + LaTeX typesetting, MCP connectors, BYOK model support. Covers frontier methods including spatial econometrics (SAR/SEM/SDM), advanced econometrics (GMM/DID/IV/RDD), bioinformatics (genomics/transcriptomics/proteomics), CAD/engineering analysis, Bayesian statistics (MCMC/Stan/PyMC), machine learning & AI (deep learning/NLP/SHAP), structural equation modeling (SEM/CFA/IRT), epidemiology (meta-analysis/PSM/competing risks). Supports national competition scenarios: Mathematical Modeling (CUMCM/MCM-ICM), Challenge Cup, Innovation & Entrepreneurship. Single Chinese sentence drives the full research workflow with full traceability. "让科研回归本质，让工具服务于思想，让创造不被重复所困"
 
 ## Notes
 
@@ -2068,6 +2068,7 @@ Professional Mode lets you achieve Stata-grade data analysis in Chinese — no p
 → [返回文档中心](../README.md)
 
 # docs/product-intro.en.md
+
 # DeepResValue — Product Introduction
 
 > **Let science return to its essence. Let tools serve ideas. Let creativity be freed from repetition.**
@@ -2076,7 +2077,7 @@ Professional Mode lets you achieve Stata-grade data analysis in Chinese — no p
 
 ## One-Line Summary
 
-**DeepResValue** is an AI research assistant for researchers across all disciplines — **zero-install, zero-configuration: open your browser for a full-stack research environment**. Drive analysis with a single Chinese sentence, automatically write code, search literature, and typeset papers. Works on **phone, tablet, and desktop** with one unified account. All frontier research analysis methods are supported — no method is out of reach. The Agent writes code in real time guided by specialized experts and executes in the cloud.
+**DeepResValue** is an **AI for Science research AI Agent SaaS platform** for researchers across all disciplines — **zero-install, zero-configuration: open your browser for a full-stack research environment**. Drive analysis with a single Chinese sentence, automatically write code, search literature, and typeset papers. Works on **phone, tablet, and desktop** with one unified account. All frontier research analysis methods are supported — no method is out of reach. The Agent writes code in real time guided by specialized experts and executes in the cloud.
 
 ---
 
@@ -2207,7 +2208,11 @@ Connect your own LLM API: DeepSeek, OpenAI, or any OpenAI-compatible endpoint. T
 | 📋 [Help Center](./features/) | Section-by-section feature docs |
 | 📚 [Documentation Index](./README.md) | Back to docs home |
 
+
+---
+
 # docs/product-intro.zh.md
+
 # DeepResValue 深度研值 — 产品介绍
 
 > **让科研回归本质，让工具服务于思想，让创造不被重复所困。**
@@ -2216,7 +2221,7 @@ Connect your own LLM API: DeepSeek, OpenAI, or any OpenAI-compatible endpoint. T
 
 ## 一句话简介
 
-**DeepResValue（深度研值）** 是面向全学科科研工作者的 AI 科研助手——**零安装零配置，打开网页即得满配科研环境**，用中文一句话驱动，自动写码分析、检索文献、排版论文。手机、平板、电脑三端互通，随时随地开展科研。前沿科研分析方法全覆盖，没有做不了的科研分析方法——Agent 实时在对应领域专家指导下写代码、云端执行。
+**DeepResValue（深度研值）** 是面向全学科科研工作者的 **AI for Science 科研 AI Agent SaaS 平台**——**零安装零配置，打开网页即得满配科研环境**，用中文一句话驱动，自动写码分析、检索文献、排版论文。手机、平板、电脑三端互通，随时随地开展科研。前沿科研分析方法全覆盖，没有做不了的科研分析方法——Agent 实时在对应领域专家指导下写代码、云端执行。
 
 ---
 
@@ -2347,6 +2352,9 @@ Connect your own LLM API: DeepSeek, OpenAI, or any OpenAI-compatible endpoint. T
 | 📋 [帮助中心](./features/) | 分册功能文档 |
 | 📚 [文档索引](./README.md) | 返回文档首页 |
 
+
+---
+
 # docs/README.md
 
 # DeepResValue 深度研值 — 文档中心
@@ -2452,7 +2460,7 @@ docs/
 
 ## 关于 DeepResValue
 
-**DeepResValue（深度研值）** 是面向全学科科研工作者的 AI 科研助手，基于先进的大语言模型构建。
+**DeepResValue（深度研值）** 是面向全学科科研工作者的 **AI for Science 科研 AI Agent SaaS 平台**，基于先进的大语言模型构建。
 
 - 🌐 官方网站：[https://deepresvalue.com/](https://deepresvalue.com/)
 
@@ -5506,11 +5514,11 @@ shasum -a 256 DeepResValue-0.1.82-macos-arm64-unsigned.zip
 
 ## What is DeepResValue?
 
-**DeepResValue (深度研值)** is an **AI research assistant Agent SaaS** platform built for researchers, graduate students, and faculty across all academic disciplines. It lets you drive complex research workflows with a single sentence in Chinese — the **科研 Agent** handles the rest: coding, data analysis, literature search, writing, and professional typesetting.
+**DeepResValue (深度研值)** is an **AI for Science research AI Agent SaaS platform** built for researchers, graduate students, and faculty across all academic disciplines. It lets you drive complex research workflows with a single sentence in Chinese — the **科研 Agent** handles the rest: coding, data analysis, literature search, writing, and professional typesetting.
 
 > *"让科研回归本质，让工具服务于思想，让创造不被重复所困"*
 
-**深度研值**是面向全学科科研工作者的 **AI 科研助手 Agent SaaS**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
+**深度研值**是面向全学科科研工作者的 **AI for Science 科研 AI Agent SaaS 平台**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
 
 平台由 **129 位科研专家**协同驱动；桌面端接入 **Stata、Zotero** 等本机科研插件，并作为面向科研工具链的 **原生 AI coding agent**，可以直接为 **Stata、R** 等本机环境编写、运行、调试代码并交付结果。
 

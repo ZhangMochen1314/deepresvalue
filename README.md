@@ -20,11 +20,11 @@
 
 ## What is DeepResValue?
 
-**DeepResValue (深度研值)** is an **AI research assistant Agent SaaS** platform built for researchers, graduate students, and faculty across all academic disciplines. It lets you drive complex research workflows with a single sentence in Chinese — the **科研 Agent** handles the rest: coding, data analysis, literature search, writing, and professional typesetting.
+**DeepResValue (深度研值)** is an **AI for Science research AI Agent SaaS platform** built for researchers, graduate students, and faculty across all academic disciplines. It lets you drive complex research workflows with a single sentence in Chinese — the **科研 Agent** handles the rest: coding, data analysis, literature search, writing, and professional typesetting.
 
 > *"让科研回归本质，让工具服务于思想，让创造不被重复所困"*
 
-**深度研值**是面向全学科科研工作者的 **AI 科研助手 Agent SaaS**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
+**深度研值**是面向全学科科研工作者的 **AI for Science 科研 AI Agent SaaS 平台**。一句中文驱动，Agent 自动完成编码分析、文献检索、论文写作与专业排版——让科研回归本质。
 
 平台由 **129 位科研专家**协同驱动；桌面端接入 **Stata、Zotero** 等本机科研插件，并作为面向科研工具链的 **原生 AI coding agent**，可以直接为 **Stata、R** 等本机环境编写、运行、调试代码并交付结果。
 

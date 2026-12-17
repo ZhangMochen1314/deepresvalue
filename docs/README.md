@@ -101,6 +101,6 @@ docs/
 
 ## 关于 DeepResValue
 
-**DeepResValue（深度研值）** 是面向全学科科研工作者的 AI 科研助手，基于先进的大语言模型构建。
+**DeepResValue（深度研值）** 是面向全学科科研工作者的 **AI for Science 科研 AI Agent SaaS 平台**，基于先进的大语言模型构建。
 
 - 🌐 官方网站：[https://deepresvalue.com/](https://deepresvalue.com/)
