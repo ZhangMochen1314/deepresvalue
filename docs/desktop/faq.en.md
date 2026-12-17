@@ -16,7 +16,7 @@ A: No. The default install is per-user. Only a few local tasks (installing syste
 A: The current Windows x64 archive is about 388 MB (it contains a ~389 MB installer with the bundled runtime). The installed app takes about 1.3 GB; allow roughly 3 GB of free disk space.
 
 **Q: Is macOS / Linux supported?**
-A: **The GitHub Releases in this repository currently host only the Windows x64 archive.** Availability of desktop clients on other platforms (including macOS) and their architectures follows what the [official download page](https://deepresvalue.com/download) actually shows. Where no desktop package is available yet, use the web or mini-program surface.
+A: The desktop client supports **Windows 10 / 11 x64** and **macOS 13+ on Apple Silicon (arm64)**. The GitHub Release provides the Windows x64 zip plus the macOS arm64 DMG (primary) and backup ZIP; macOS users should use the **r2 rebuild** — see the [macOS install guide](./install-macos.en.md). Intel Macs and Linux are not currently offered a desktop client; use the web or mini-program surface there.
 
 ---
 

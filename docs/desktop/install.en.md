@@ -1,6 +1,6 @@
 # Desktop Download, Verify & Install (Windows x64)
 
-> This page covers the **Windows x64 · 0.1.82 unsigned archive**. The GitHub Releases in this repository currently host only the Windows x64 archive. For macOS, follow the [official download page](https://deepresvalue.com/download).
+> This page covers the **Windows x64 · 0.1.82 unsigned archive**. For macOS on Apple Silicon, see the [macOS install guide](./install-macos.en.md).
 
 ## 1. Download
 

@@ -118,7 +118,7 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 
 ## Desktop Client
 
-**可选的原生桌面客户端（当前本仓库 GitHub Release：Windows x64）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
+**可选的原生桌面客户端（Windows x64 / macOS Apple Silicon）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
 并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**（处理本机文件、调用本机软件、
 使用本机环境变量），权限分成「只读 / 工作区读写 / 完全访问」三档，可随时取消。
 
@@ -132,20 +132,20 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
   <a href="https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82">下载 0.1.82</a>
 </p>
 
-> **发布状态（2026-12-18）**：[GitHub Release v0.1.82](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) 已公开 **Windows x64 未签名压缩包** `DeepResValue-0.1.82-win64-unsigned.zip`（388,060,142 B），并附 `SHA256SUMS.txt`。版本、大小与 SHA256 见 [RELEASES.md](RELEASES.md)；其他平台（包括 macOS）的桌面端提供情况以[官网下载页](https://deepresvalue.com/download)实际显示为准。**无自动更新，安装前请先校验并彻底卸载旧版。**
+> **发布状态（2026-12-18）**：[GitHub Release v0.1.82](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) 已公开未签名安装包：**Windows x64** zip（`DeepResValue-0.1.82-win64-unsigned.zip`，388,060,142 B）与 **macOS arm64 重打 r2** 的 DMG（主下载，460,690,627 B）及备用 ZIP（451,295,046 B），附统一 `SHA256SUMS.txt`。版本、大小与 SHA256 见 [RELEASES.md](RELEASES.md)。支持 Windows 10 / 11 x64 与 macOS 13+ Apple Silicon；Intel Mac、Linux 暂不提供。**无自动更新，安装前请先校验并彻底卸载旧版；macOS 请使用 r2 修正包。**
 
 | 你需要什么 | 用哪个端 |
 |------------|----------|
 | 分析、写作、排版、文献检索 | 网页端（零安装，现在就能用） |
-| 原生窗口、系统通知、长时间任务 | 桌面端（Windows x64 已可在 GitHub Release 下载；其他平台以官网为准） |
+| 原生窗口、系统通知、长时间任务 | 桌面端（Windows x64 与 macOS Apple Silicon 均可在 GitHub Release 下载） |
 | 处理本机文件、调用本机软件、内网资源 | 桌面端 + 显式选择「本机执行」 |
 | 手机上随手用 | 小程序端 / 手机浏览器 |
 
 - 默认**不在你的电脑上执行**任何任务；本机执行需要你在界面上主动选择。
 - 本机文件留在你的电脑上，**不是持久化数据**；正式交付物需回传云端才能跨设备查看。
-- 桌面端**未取得代码签名证书**，首次运行会有 SmartScreen 提示（确认 SHA256 后由你决定是否点「更多信息 → 仍要运行」）；没有自动更新或应用内自动升级。
+- 桌面端**未取得代码签名证书**：Windows 首次运行会有 SmartScreen 提示（确认 SHA256 后由你决定是否点「更多信息 → 仍要运行」）；macOS 首次打开需右键应用 →「打开」一次。没有自动更新或应用内自动升级，不要关闭系统安全防护。
 
-详细文档：[安装与升级](docs/desktop/install.zh.md) · [本地执行与隐私](docs/desktop/local-execution.zh.md) · [常见问题](docs/desktop/faq.zh.md)
+详细文档：[Windows 安装与升级](docs/desktop/install.zh.md) · [macOS 安装与升级](docs/desktop/install-macos.zh.md) · [本地执行与隐私](docs/desktop/local-execution.zh.md) · [常见问题](docs/desktop/faq.zh.md)
 
 ---
 

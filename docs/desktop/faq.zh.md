@@ -16,7 +16,7 @@ A：不需要。默认按用户安装。只有少数"安装系统级依赖"的�
 A：当前 Windows x64 压缩包约 388 MB（内含约 389 MB 的安装器与运行时）；安装后约占 1.3 GB，建议预留约 3 GB 磁盘空间。
 
 **Q：支持 macOS / Linux 吗？**
-A：**本仓库的 GitHub Release 当前只托管 Windows x64 压缩包**。其他平台（包括 macOS）是否提供桌面端、提供哪些架构，以[官网下载页](https://deepresvalue.com/download)实际显示为准；当前没有桌面端包的平台可先用网页端或小程序端。
+A：桌面端支持 **Windows 10 / 11 x64** 与 **macOS 13 及以上的 Apple Silicon（arm64）**。本仓库 GitHub Release 提供 Windows x64 zip、macOS arm64 DMG（主下载）与备用 ZIP；macOS 请使用 **r2 修正包**，详见 [macOS 安装文档](./install-macos.zh.md)。Intel Mac 与 Linux 暂不提供桌面端，可先用网页端或小程序端。
 
 ---
 

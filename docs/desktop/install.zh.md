@@ -1,6 +1,6 @@
 # 桌面端下载、校验与安装（Windows x64）
 
-> 本页适用于 **Windows x64 · 0.1.82 未签名压缩包**。当前本仓库的 GitHub Releases 只托管 Windows x64 包；macOS 版请以[官网下载页](https://deepresvalue.com/download)为准。
+> 本页适用于 **Windows x64 · 0.1.82 未签名压缩包**。macOS（Apple Silicon）用户请见 [macOS 安装文档](./install-macos.zh.md)。
 
 ## 1. 下载
 
