@@ -28,7 +28,7 @@
 |------|------|---------|
 | **桌面端** | [总览](./desktop/README.md) · [安装与升级](./desktop/install.zh.md) · [本地执行与隐私](./desktop/local-execution.zh.md) · [常见问题](./desktop/faq.zh.md) | [Overview](./desktop/README.md) · [Install](./desktop/install.en.md) · [Local execution & privacy](./desktop/local-execution.en.md) · [FAQ](./desktop/faq.en.md) |
 | **平台架构** | [架构总览](./architecture/README.md) · [平台架构（对外）](./architecture/platform.zh.md) | [Architecture](./architecture/README.md) · [Platform architecture (public)](./architecture/platform.en.md) |
-| **版本发布** | [RELEASES.md](../RELEASES.md)（版本 / 大小 / SHA256） | [RELEASES.md](../RELEASES.md) (version / size / SHA256) |
+| **版本发布** | [RELEASES.md](../RELEASES.md)（版本 / 大小 / SHA256） · [0.1.82 发布说明](./desktop/release-notes/v0.1.82.md) | [RELEASES.md](../RELEASES.md) (version / size / SHA256) · [0.1.82 release notes](./desktop/release-notes/v0.1.82.md) |
 
 > 架构文档只描述**对外可观测**的链路与边界；服务端实现、部署拓扑与基础设施标识不在公开范围。
 

@@ -7,16 +7,16 @@ A: No. The installer is **not code-signed**, so SmartScreen blocks it by default
 If you would rather verify first, compare the SHA256 as described in the [install guide](./install.en.md).
 
 **Q: My antivirus quarantined the installer.**
-A: Add an exception and reinstall. If it keeps getting quarantined, re-download from the official channel and verify the SHA256; if the hash matches and it is still blocked, the cause is your local security policy — the platform does not provide ways to bypass it.
+A: First confirm the download source and verify the SHA256. An unsigned app may be blocked by antivirus or endpoint security policy; do not disable protection for it. Whether to allow it is a decision for you or your administrator under your local security policy. If the hash does not match, delete the file and download it again.
 
 **Q: Do I need administrator rights?**
 A: No. The default install is per-user. Only a few local tasks (installing system-level dependencies) trigger UAC.
 
 **Q: How large is the installer?**
-A: About 517 MB for the current version (bundled runtime included); allow roughly 2 GB of free disk after installation.
+A: The current Windows x64 archive is about 388 MB (it contains a ~389 MB installer with the bundled runtime). The installed app takes about 1.3 GB; allow roughly 3 GB of free disk space.
 
 **Q: Is macOS / Linux supported?**
-A: The current public release is Windows x64 only. On other platforms, use the web or mini-program surface.
+A: **The GitHub Releases in this repository currently host only the Windows x64 archive.** Availability of desktop clients on other platforms (including macOS) and their architectures follows what the [official download page](https://deepresvalue.com/download) actually shows. Where no desktop package is available yet, use the web or mini-program surface.
 
 ---
 
@@ -63,17 +63,16 @@ A: Yes. Long tasks run as jobs with progress, output, and stop controls; closing
 ## Upgrade and Uninstall
 
 **Q: How do I upgrade?**
-A: Settings → bottom of the Account page → Software Update; or download the new installer and install over the old one. Upgrading requires no re-login and does not affect workspace files.
+A: **There is no auto-update and no in-app updater.** Download the new archive manually from [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases) or the official download page, verify it, back up your workspace, completely uninstall the old version, then install the new one. **Do not install over the old build.** Sign in again to access cloud sessions and artifacts. See the [install guide](./install.en.md).
 
 **Q: The upgrade failed.**
-A: Fully quit the app and retry; if it still fails, download the latest installer manually and install over. Sessions and workspace files are unaffected.
+A: Fully quit the app and back up local data, and confirm the new archive's hash. If leftovers from an old build cause problems, clean up completely as described in the bundled `安装说明.txt` and reinstall; do not repeatedly over-install.
 
 **Q: Will uninstalling delete my files?**
-A: Not your workspace files. Uninstall removes program files and the bundled runtime; the user-data directory may remain and can be cleaned manually.
-Cloud sessions and artifacts are unaffected — sign in again to see them.
+A: Cloud sessions, artifacts and account data are unaffected; sign in again to reach them. Uninstall removes program files and the bundled runtime and may clear local caches, the local file index or app data. **Back up local workspace files beforehand; do not assume uninstall preserves them.**
 
 **Q: Any leftovers after uninstall?**
-A: Possibly: the user-data directory (config and session cache) and your own workspace files. The former can be deleted manually; the latter is your data and the platform will not delete it for you.
+A: App configuration, caches or local workspace files may remain. Confirm the path and contents first, then decide whether to clean them as described in the bundled `安装说明.txt` and the [install guide](./install.en.md). Do not delete folders whose origin you cannot confirm.
 
 ---
 
@@ -90,4 +89,4 @@ A: Cloud storage, synced with your account. Local files in your workspace are no
 
 ---
 
-**Still stuck?** Search the [documentation hub](../README.md) first; if that does not help, contact us through the official website with: version, Windows version, reproduction steps, and log files.
+**Still stuck?** Search the [documentation hub](../README.md) first; if that does not help, contact us through the official website with: version, operating-system version, reproduction steps, and log files.

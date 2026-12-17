@@ -12,6 +12,8 @@
 - Dozens of MCP connectors integrated and continuously expanding
 - Covers frontier methods: spatial econometrics, advanced econometrics, bioinformatics, CAD analysis, Bayesian statistics, machine learning/AI, structural equation modeling, epidemiology
 - Supports national competitions: Mathematical Modeling (CUMCM/MCM-ICM), Challenge Cup, Innovation & Entrepreneurship
+- Optional desktop client with native window and opt-in local execution on the user's own machine. GitHub Releases currently host only the unsigned Windows x64 0.1.82 archive (`DeepResValue-0.1.82-win64-unsigned.zip`); installers are never stored in this repository's git history. Desktop availability for other platforms (including macOS) follows the official download page. No auto-update. Verify SHA256 and completely uninstall older versions before installing.
+- Architecture docs describe externally observable behavior only (surfaces, capabilities, execution model, data boundaries); no server-side implementation is published
 - Official website: https://deepresvalue.com/
 
 ## Keywords
@@ -919,7 +921,7 @@ The platform has integrated **dozens of MCP connectors**, letting you call third
 |--------|----------|
 | 📊 **城市宏观面板** | 2000-2023 年，GDP、人口、就业、产业、财政、贸易、金融等 325 个指标 |
 | 🏙️ **省级宏观面板** | 2000-2023 年，人口、经济、财政、教育、就业等 2468 个指标 |
-| 🏘️ **县域面板** | 2000-2023 年，人口、经济、财政、教育、卫生等 61 个指标 |
+| 🏘️ **县域面板** | 2000-2023 年，人口、经济、财政、教育、卫生等 91 个指标 |
 | 💼 **上市公司财务面板** | 2000-2023 年，30 个核心财务指标 |
 | 🏢 **上市公司治理控制变量** | 2000-2023 年，财务、治理、市场等 84 个指标 |
 | 📍 **上市公司行业与地理位置** | 2000-2023 年，证券代码、行业、所属省份 |
@@ -954,7 +956,7 @@ AI 自动加载对应数据搜集专家，从外部数据源获取结构化数�
 | **百度文库 / OCR** | 文档处理 | 文献图像识别、文档解析 |
 | **开放学术四件套** | 学术元数据 | arXiv / PubMed / Crossref / Semantic Scholar（免认证） |
 | **腾讯地图** | 地理服务 | 地理编码、POI 搜索、路线规划 |
-| **腾讯问卷 / 会议** | 协作工具 | 问卷调研、会议纪要 |
+| **腾讯会议** | 协作工具 | 会议纪要 |
 | **TickDB** | 量化行情 | 外汇、贵金属、指数、美股/港股/A 股、加密货币量化数据 |
 
 > 连接器持续扩展中。部分连接器（如北大法宝、万得 Wind）需要你填入自己的 API Token（BYOK），平台不额外收取服务费。
@@ -2270,7 +2272,7 @@ Connect your own LLM API: DeepSeek, OpenAI, or any OpenAI-compatible endpoint. T
 | **百度文库 / OCR** | 文档处理 | 文献图像识别、文档解析 |
 | **开放学术四件套** | 学术元数据 | arXiv / PubMed / Crossref / Semantic Scholar（免认证） |
 | **腾讯地图** | 地理服务 | 地理编码、POI 搜索、路线规划 |
-| **腾讯问卷 / 会议** | 协作工具 | 问卷调研、会议纪要 |
+| **腾讯会议** | 协作工具 | 会议纪要 |
 | **TickDB** | 量化行情 | 外汇、贵金属、指数、美股/港股/A 股、加密货币量化数据 |
 
 > 连接器持续扩展中，平台首页「外部连接器」页面可查看完整列表。
@@ -2346,11 +2348,12 @@ Connect your own LLM API: DeepSeek, OpenAI, or any OpenAI-compatible endpoint. T
 | 📚 [文档索引](./README.md) | 返回文档首页 |
 
 # docs/README.md
+
 # DeepResValue 深度研值 — 文档中心
 
 > **让科研回归本质，让工具服务于思想，让创造不被重复所困。**
 
-欢迎查阅 DeepResValue（深度研值）的开源用户文档。本仓库包含产品介绍、完整用户指南和分册帮助中心文档，涵盖平台所有核心功能的使用说明。
+欢迎查阅 DeepResValue（深度研值）的开源用户文档。本仓库包含产品介绍、完整用户指南、分册帮助中心文档，以及**桌面端使用文档**与**对外平台架构说明**，涵盖平台所有核心功能的使用说明与可观测架构边界。
 
 ---
 
@@ -2369,6 +2372,16 @@ Connect your own LLM API: DeepSeek, OpenAI, or any OpenAI-compatible endpoint. T
 |------|------|------|
 | 🇨🇳 中文 | [user-guide.zh.md](./user-guide.zh.md) | 完整使用指南（快速开始/界面/核心功能/文件专家/溯源/对话管理/积分/FAQ/扩展能力） |
 | 🇬🇧 English | [user-guide.en.md](./user-guide.en.md) | Complete user guide (Quick Start / Interface / Core Features / Files & Experts / Traceability / Conversation / Credits / FAQ / Extensions) |
+
+### 🖥️ 桌面端与架构
+
+| 分类 | 中文 | English |
+|------|------|---------|
+| **桌面端** | [总览](./desktop/README.md) · [安装与升级](./desktop/install.zh.md) · [本地执行与隐私](./desktop/local-execution.zh.md) · [常见问题](./desktop/faq.zh.md) | [Overview](./desktop/README.md) · [Install](./desktop/install.en.md) · [Local execution & privacy](./desktop/local-execution.en.md) · [FAQ](./desktop/faq.en.md) |
+| **平台架构** | [架构总览](./architecture/README.md) · [平台架构（对外）](./architecture/platform.zh.md) | [Architecture](./architecture/README.md) · [Platform architecture (public)](./architecture/platform.en.md) |
+| **版本发布** | [RELEASES.md](../RELEASES.md)（版本 / 大小 / SHA256） · [0.1.82 发布说明](./desktop/release-notes/v0.1.82.md) | [RELEASES.md](../RELEASES.md) (version / size / SHA256) · [0.1.82 release notes](./desktop/release-notes/v0.1.82.md) |
+
+> 架构文档只描述**对外可观测**的链路与边界；服务端实现、部署拓扑与基础设施标识不在公开范围。
 
 ### 📋 帮助中心（分册）
 
@@ -2391,6 +2404,15 @@ docs/
 ├── README.md                              ← 本文件（文档索引）
 ├── product-intro.{zh,en}.md               ← 产品介绍
 ├── user-guide.{zh,en}.md                  ← 用户指南（完整版）
+├── desktop/                               ← 桌面端
+│   ├── README.md                          ← 桌面端总览
+│   ├── install.{zh,en}.md                 ← 安装与升级
+│   ├── local-execution.{zh,en}.md         ← 本地执行与隐私
+│   ├── faq.{zh,en}.md                     ← 常见问题
+│   └── release-notes/                     ← 版本发布说明
+├── architecture/                          ← 对外平台架构
+│   ├── README.md
+│   └── platform.{zh,en}.md
 ├── getting-started/                       ← 快速开始
 │   ├── README.md                          ← 分册索引
 │   ├── index.{zh,en}.md
@@ -2424,6 +2446,8 @@ docs/
     └── index.{zh,en}.md
 ```
 
+> 仓库根目录另有 `RELEASES.md`：版本索引、安装包大小与 SHA256。
+
 ---
 
 ## 关于 DeepResValue
@@ -2431,6 +2455,9 @@ docs/
 **DeepResValue（深度研值）** 是面向全学科科研工作者的 AI 科研助手，基于先进的大语言模型构建。
 
 - 🌐 官方网站：[https://deepresvalue.com/](https://deepresvalue.com/)
+
+
+---
 
 # docs/user-guide.en.md
 # DeepResValue — User Guide
@@ -2501,13 +2528,13 @@ All four compute kernels (Python / R / MATLAB-Octave / SPICE-ngspice) + Word / L
 
 When Focus Mode is enabled, AI first plans the complete execution strategy, gets your confirmation, then executes step by step. Every step is fully transparent and adjustable at any time.
 
-### ⚡ Three Performance Modes — Control Your Credits
+### ⚡ Fixed Ultimate Mode — Full Research Capability
 
-| Mode | Best For | Credit Cost |
-|------|----------|-------------|
-| ⚡ **Ultimate Mode** | Complex analysis, paper writing, mathematical modeling | Higher (full research capabilities) |
-| 🚀 **Performance Mode** | Daily Q&A, simple queries, brainstorming | Lower (~50% savings) |
-| 🪶 **Economy Mode** | Concept questions, casual chat | Lowest (pure conversation) |
+The platform **always uses Ultimate Mode**: every conversation runs with the full research specification and the complete toolset, suited to complex analysis, paper writing, and mathematical modeling.
+
+The input box no longer offers a tier switcher (Ultimate / Performance / Economy); there is nothing to choose. Credits are billed at the Ultimate tier.
+
+> This avoids quality differences caused by tier selection — every task runs at the platform's full capability.
 
 ---
 
@@ -2610,15 +2637,13 @@ Switch between **Mentor/Academic/Professional/General** conversation styles at a
 
 View all files associated with the current conversation — uploaded files and AI-generated outputs. Supports online preview and one-click download.
 
-### 5.6 Performance Mode ⚡
+### 5.6 Ultimate Mode ⚡
 
-Control credit consumption with three tiers:
+The platform **always uses Ultimate Mode**: the full research specification and the complete toolset, suited to complex analysis, paper writing, and mathematical modeling.
 
-| Mode | Best For | Credits |
-|------|----------|---------|
-| ⚡ **Ultimate** (default) | Complex analysis, papers, modeling | Baseline |
-| 🚀 **Performance** | Daily Q&A, simple analysis | ~50% savings |
-| 🪶 **Economy** | Concept Q&A, casual chat | Minimum |
+The input box no longer offers a tier switcher (Ultimate / Performance / Economy); every conversation runs at Ultimate Mode with nothing to choose.
+
+> 💡 Credits are billed at the Ultimate tier. Performance / Economy switching is not offered, avoiding quality differences caused by tier selection.
 
 ---
 
@@ -2935,12 +2960,12 @@ Use your own LLM API Key. After connecting, conversations use your model and quo
 3. [快速开始](#3-快速开始)
 4. [三种使用模式](#4-三种使用模式)
 5. [输入框功能面板](#5-输入框功能面板)
-   - 5.1 [专注模式](#51-专注模式)
+   - 5.1 [计划模式](#51-计划模式)
    - 5.2 [深度思考](#52-深度思考)
    - 5.3 [联网搜索](#53-联网搜索)
    - 5.4 [模式选择器](#54-模式选择器)
    - 5.5 [文件管理](#55-文件管理)
-   - 5.6 [性能模式](#56-性能模式-)
+   - 5.6 [极致模式](#56-极致模式-)
 6. [核心功能详解](#6-核心功能详解)
    - 6.1 [自然语言数据分析](#61-自然语言数据分析)
    - 6.2 [数据搜集与数据源](#62-数据搜集与数据源)
@@ -3001,21 +3026,17 @@ Use your own LLM API Key. After connecting, conversations use your model and quo
 
 四大计算内核（Python / R / MATLAB-Octave / SPICE-ngspice）+ Word / LaTeX 排版引擎全部**云端预配置**，用户无需任何安装配置，打开网页应用即得满配环境。**手机、平板、电脑三端统一账号、数据互通、随意切换**，均具备满配能力。
 
-### 🎯 专注模式 —— 复杂任务自动驾驶
+### 🎯 计划模式 —— 复杂任务自动驾驶
 
-开启专注模式后，AI 会先规划完整的执行方案，经你确认后逐步执行。每步过程完全透明，随时可干预调整。无论是完整论文流程、项目申报书撰写还是竞赛报告，专注模式都能确保 AI 不偏离目标。
+开启计划模式后，AI 会先规划完整的执行方案，经你确认后逐步执行。每步过程完全透明，随时可干预调整。无论是完整论文流程、项目申报书撰写还是竞赛报告，计划模式都能确保 AI 不偏离目标。
 
-### ⚡ 三档性能模式 —— 你的积分你做主
+### ⚡ 平台固定极致模式 —— 完整科研能力
 
-平台提供**极致模式、性能模式、经济模式**三档性能选择，按需切换，灵活掌控积分消耗：
+平台**固定使用极致模式**：每次对话都按完整科研规范、全部工具能力执行，适合复杂分析、论文写作、数学建模。
 
-| 模式 | 适合场景 | 积分消耗 |
-|------|----------|----------|
-| ⚡ **极致模式** | 复杂分析、论文写作、数学建模 | 较多（完整科研能力） |
-| 🚀 **性能模式** | 日常问答、简单查询、思路探讨 | 较少（省约一半） |
-| 🪶 **经济模式** | 概念问答、闲聊 | 最少（纯对话最省） |
+输入框不再提供「极致 / 性能 / 经济」档位切换按钮，也无需选择；积分按极致档计。
 
-> 三种模式**不额外收费**，均为平台免费提供的能力——你可以根据当前任务的复杂度随时切换，做到「该省省、该花花」。
+> 这样避免因档位选择导致输出质量差异——每个任务都按平台最完整的能力执行。
 
 ---
 
@@ -3051,12 +3072,13 @@ Use your own LLM API Key. After connecting, conversations use your model and quo
 
 | 功能 | 说明 |
 |------|------|
-| 🎯 **专注模式** | 先规划后执行，AI 自主拆解复杂任务并逐步完成 |
+| 🎯 **计划模式** | 先规划后执行，AI 自主拆解复杂任务并逐步完成 |
 | 💎 **深度思考** | 启用深度推理链，适合复杂逻辑与数学分析 |
 | 🌐 **联网搜索** | 实时检索最新信息与学术文献 |
 | 🎭 **模式选择** | 切换导师/学术/专业/通用四种对话风格 |
 | 📁 **文件管理** | 查看当前对话的上传文件和产出文件，支持预览和下载 |
-| ⚡ **性能模式** | 切换极致/性能/经济三档，灵活掌控积分消耗 |
+
+> 平台固定使用极致模式，输入框没有档位切换入口；详细说明见 [5.6 极致模式](#56-极致模式-)。
 
 > 💡 详细说明请参见 [第 5 节：输入框功能面板](#5-输入框功能面板)。
 
@@ -3122,9 +3144,9 @@ AI 当你的专属学术导师，一步步引导你完成研究设计、推荐�
 
 在主对话页面的输入框上方，有一排**功能切换按钮（药丸按钮）**，让你在发送消息前快速调整 AI 的行为模式：
 
-### 5.1 专注模式 🎯
+### 5.1 计划模式 🎯
 
-**专注模式是深度研值的「自动驾驶」模式**——先规划，后执行，AI 自主拆解复杂任务并逐步完成。默认关闭，需要时手动开启。
+**计划模式是深度研值的「自动驾驶」模式**——先规划，后执行，AI 自主拆解复杂任务并逐步完成。默认关闭，需要时手动开启。
 
 **核心特点：**
 
@@ -3135,7 +3157,7 @@ AI 当你的专属学术导师，一步步引导你完成研究设计、推荐�
 | 🔍 **过程完全透明** | 每一步子任务的思考链、工具调用、代码执行日志全部可见，随时可展开查看 |
 | ⏸️ **可随时干预** | 在计划阶段可以调整步骤顺序或跳过不必要环节，AI 实时适配 |
 
-**何时开启专注模式？**
+**何时开启计划模式？**
 - ✅ 复杂多步骤任务（如完整论文写作、项目申报书撰写、竞赛报告全流程）
 - ✅ 需要严密的逻辑推理链（如理论推导、方法论证）
 - ✅ 希望看到完整的执行计划再动手
@@ -3143,13 +3165,13 @@ AI 当你的专属学术导师，一步步引导你完成研究设计、推荐�
 
 **与普通模式的区别：**
 
-| | 普通模式 | 专注模式 |
+| | 普通模式 | 计划模式 |
 |---|---------|---------|
 | 执行方式 | 直接执行，边想边做 | 先生成计划 → 确认 → 逐步执行 |
 | 适用任务 | 单一任务、快速问答 | 复杂多阶段任务 |
 | 透明度 | 工具调用可见 | 计划 + 工具调用 + 子任务卡片全可见 |
 
-> 💡 **技巧**：开启专注模式后，AI 会先生成一个「任务计划书」，你可以说「第一步跳过」「增加一个质量检查步骤」来调整计划，然后说「确认执行」开始。
+> 💡 **技巧**：开启计划模式后，AI 会先生成一个「任务计划书」，你可以说「第一步跳过」「增加一个质量检查步骤」来调整计划，然后说「确认执行」开始。
 
 ### 5.2 深度思考 💎
 
@@ -3195,34 +3217,13 @@ AI 当你的专属学术导师，一步步引导你完成研究设计、推荐�
 
 > 💡 文件管理按钮只在有文件关联时显示，新对话中不会出现。
 
-### 5.6 性能模式 ⚡
+### 5.6 极致模式 ⚡
 
-**性能模式是你控制积分消耗的「油门」**——根据任务复杂度选择合适的档位，既能保证效果，又能节省积分。
+平台固定使用**极致模式**：完整科研规范、全部工具能力，适合复杂分析、论文写作、数学建模。
 
-点击输入框上方的**性能模式切换按钮**（默认显示「⚡ 极致模式」），展开下拉菜单选择档位：
+输入框不再提供「极致 / 性能 / 经济」档位切换按钮，所有对话都按极致模式执行，无需选择。
 
-| 模式 | 图标 | 适合场景 | 说明 |
-|------|------|----------|------|
-| ⚡ **极致模式** | ⚡ | 复杂分析、论文写作、数学建模 | 科研火力全开，能力最完整，适合复杂任务（默认档） |
-| 🚀 **性能模式** | 🚀 | 日常问答、简单查询、思路探讨 | 速度快、积分省一半，简单任务够用 |
-| 🪶 **经济模式** | 🪶 | 概念问答、闲聊、快速检索 | 纯聊天最省，积分花得最少、响应最快 |
-
-**各档位差异：**
-
-| 维度 | ⚡ 极致模式 | 🚀 性能模式 | 🪶 经济模式 |
-|------|------------|------------|------------|
-| 提示词完整度 | 完整科研规范 | 精简版 | 最精简 |
-| 工具调用能力 | 全部工具可用 | 核心工具可用 | 基础对话，复杂任务自动加载完整规范 |
-| 适合任务 | 多步骤分析、论文写作 | 单一问题、简单分析 | 概念问答、思路探讨 |
-| 积分消耗 | 基准 | 约省一半 | 最少 |
-
-**如何切换？**
-
-1. 点击输入框上方的**性能模式按钮**（显示当前模式图标和名称）
-2. 在下拉菜单中选择目标档位
-3. 切换即时生效，**同一对话中可随时切换**
-
-> 💡 **选择建议**：心里没底就选极致模式（默认）；日常简单问答切性能模式省钱；纯聊天用经济模式。遇到复杂分析/论文/建模时建议切回极致模式，确保输出质量。
+> 💡 积分按极致档计。平台不提供性能 / 经济档切换，避免因档位选择导致输出质量差异。
 
 ---
 
@@ -3274,7 +3275,7 @@ AI 当你的专属学术导师，一步步引导你完成研究设计、推荐�
 |--------|----------|
 | 📊 **城市宏观面板** | 2000-2023 年，GDP、人口、就业、产业、财政、贸易、金融等 325 个指标 |
 | 🏙️ **省级宏观面板** | 2000-2023 年，人口、经济、财政、教育、就业等 2468 个指标 |
-| 🏘️ **县域面板** | 2000-2023 年，人口、经济、财政、教育、卫生等 61 个指标 |
+| 🏘️ **县域面板** | 2000-2023 年，人口、经济、财政、教育、卫生等 91 个指标 |
 | 💼 **上市公司财务面板** | 2000-2023 年，30 个核心财务指标 |
 | 🏢 **上市公司治理控制变量** | 2000-2023 年，财务、治理、市场等 84 个指标 |
 | 📍 **上市公司行业与地理位置** | 2000-2023 年，证券代码、行业、所属省份 |
@@ -3696,20 +3697,20 @@ AI 在分析过程中生成的文件（报告、图表、代码等）会自动�
 
 ## 12. 常见问题
 
-### Q1：专注模式适合什么时候使用？
+### Q1：计划模式适合什么时候使用？
 
-专注模式采用「先规划后执行」策略，适合需要多步骤协调的复杂任务。当你需要 AI 完成包含多个阶段的复杂任务时（如完整的论文写作流程、项目申报书撰写、竞赛报告全流程），开启专注模式可以让 AI 先生成完整的执行计划供你审核，确认后再逐步执行。每步过程完全透明，随时可以干预调整。
+计划模式采用「先规划后执行」策略，适合需要多步骤协调的复杂任务。当你需要 AI 完成包含多个阶段的复杂任务时（如完整的论文写作流程、项目申报书撰写、竞赛报告全流程），开启计划模式可以让 AI 先生成完整的执行计划供你审核，确认后再逐步执行。每步过程完全透明，随时可以干预调整。
 
-简单问答、翻译、单一分析任务则不需要开启专注模式，普通模式即可快速完成。
+简单问答、翻译、单一分析任务则不需要开启计划模式，普通模式即可快速完成。
 
 ---
 
-### Q2：深度思考、联网搜索、专注模式可以同时开启吗？
+### Q2：深度思考、联网搜索、计划模式可以同时开启吗？
 
 **可以。** 三个功能可独立开启/关闭，互不冲突：
 
-- 专注模式 + 深度思考：复杂任务先规划，每步都经过深度推理——适合高难度方法论研究
-- 专注模式 + 联网搜索：复杂任务按计划执行，每步实时检索最新文献——适合文献综述和前沿追踪
+- 计划模式 + 深度思考：复杂任务先规划，每步都经过深度推理——适合高难度方法论研究
+- 计划模式 + 联网搜索：复杂任务按计划执行，每步实时检索最新文献——适合文献综述和前沿追踪
 - 深度思考 + 联网搜索：单一问题深度推理同时检索外部信息验证——适合方法选择和技术验证
 
 > ⚠️ 三个功能同时开启时，每次响应时间会显著增加，建议按需组合。
@@ -3786,17 +3787,9 @@ AI 在分析过程中生成的文件（报告、图表、代码等）会自动�
 
 ---
 
-### Q14：极致模式、性能模式、经济模式有什么区别？该怎么选？
+### Q14：为什么输入框没有性能模式切换？
 
-三档模式的**核心区别在于提示词的完整度**，直接影响 AI 的响应质量和积分消耗：
-
-- **极致模式**（默认）：完整科研规范，适合复杂分析、论文写作、数学建模——「心里没底就选它」
-- **性能模式**：精简版规范，速度快、积分省约一半——适合日常问答和简单查询
-- **经济模式**：最精简，积分花得最少、响应最快——适合概念问答和闲聊
-
-切换方式：点击输入框上方的**性能模式按钮**，在下拉菜单中选择。同一对话中可随时切换，即时生效。
-
-> 💡 需要跑代码、查资料、写论文时，经济模式也会自动加载完整规范，能力不打折。放心用。
+平台固定使用**极致模式**（完整科研规范），不再提供性能 / 经济档切换。所有对话都按平台最完整的能力执行，避免因档位选择导致输出质量差异；积分也按极致档计。
 
 ---
 
@@ -3881,7 +3874,7 @@ AI 在分析过程中生成的文件（报告、图表、代码等）会自动�
 | **百度文库 / OCR** | 文档处理 | 文献图像识别、文档解析 |
 | **开放学术四件套** | 学术元数据 | arXiv / PubMed / Crossref / Semantic Scholar（免认证） |
 | **腾讯地图** | 地理服务 | 地理编码、POI 搜索、路线规划 |
-| **腾讯问卷 / 会议** | 协作工具 | 问卷调研、会议纪要 |
+| **腾讯会议** | 协作工具 | 会议纪要 |
 | **TickDB** | 量化行情 | 外汇、贵金属、指数、美股/港股/A 股、加密货币量化数据 |
 
 > 💡 连接器持续扩张中，平台首页「外部连接器」页面可查看完整列表和上线状态。
@@ -3970,6 +3963,7 @@ BYOK（Bring Your Own Key）让你使用自己的 LLM API Key 接入对话功能
 
 DeepResValue 桌面端是**可选的**原生客户端：基于 Chromium 的原生窗口，复用网页端的同一套实现，
 并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**。
+本仓库的 GitHub Releases 当前托管 **Windows x64** 0.1.82 未签名压缩包；其他平台（包括 macOS）的桌面端提供情况以[官网下载页](https://deepresvalue.com/download)实际显示为准。
 
 > 不装桌面端也能用。网页端（手机 / 平板 / 电脑浏览器）是全功能主入口；桌面端解决的是
 > "需要原生窗口体验"和"需要在本机跑东西"两类需求。
@@ -3990,8 +3984,12 @@ DeepResValue 桌面端是**可选的**原生客户端：基于 Chromium 的原�
 
 ## 版本与校验
 
-当前公开版本、安装包大小与 SHA256 见 [RELEASES.md](../../RELEASES.md)。
-安装包**未做代码签名**，Windows 首次运行会弹 SmartScreen 提示——这是预期行为，处理方式见安装文档。
+**当前公开版本：0.1.82（Windows x64，2026-12-17 构建）**，可在 [GitHub Release v0.1.82](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) 下载 `DeepResValue-0.1.82-win64-unsigned.zip` 与 `SHA256SUMS.txt`。[发布说明](./release-notes/v0.1.82.md) · [完整版本与校验值](../../RELEASES.md)。
+
+- 当前压缩包约 388 MB，安装后约占 1.3 GB；支持 Windows 10 / 11 x64。
+- 安装包**未取得代码签名证书**，首次运行会显示 SmartScreen「未知发布者」提示；确认 SHA256 一致后，由你决定是否点「更多信息 → 仍要运行」。处理方式见[安装文档](./install.zh.md)。
+- **无自动更新 / 无应用内自动升级**；新版本须手动下载、校验。
+- **安装 0.1.82 前必须先备份并彻底卸载旧版，不要覆盖安装**；详见[安装文档](./install.zh.md)与压缩包内 `安装说明.txt`。
 
 ## 数据放在哪
 
@@ -4008,182 +4006,220 @@ DeepResValue 桌面端是**可选的**原生客户端：基于 Chromium 的原�
 
 # docs/desktop/install.zh.md
 
-# 桌面端安装与升级（Windows）
+# 桌面端下载、校验与安装（Windows x64）
+
+> 本页适用于 **Windows x64 · 0.1.82 未签名压缩包**。当前本仓库的 GitHub Releases 只托管 Windows x64 包；macOS 版请以[官网下载页](https://deepresvalue.com/download)为准。
 
 ## 1. 下载
 
-| 渠道 | 地址 |
+| 渠道 | 用途 |
 |------|------|
-| GitHub Releases（推荐，可校验） | <https://github.com/ZhangMochen1314/deepresvalue/releases/latest> |
-| 官方网站 | <https://deepresvalue.com/> |
+| [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) | 下载 `DeepResValue-0.1.82-win64-unsigned.zip` 与校验文件 `SHA256SUMS.txt` |
+| [版本与校验索引](../../RELEASES.md) | 当前公开版本、文件大小、SHA256 与发布说明 |
+| [官网下载页](https://deepresvalue.com/download) | 官方获取入口与其他已公开平台版本，以页面实际显示为准 |
 
-下载文件名形如 `DeepResValue-<版本号>-setup.exe`。当前公开版本、文件大小与 SHA256 见仓库根目录的 [RELEASES.md](../../RELEASES.md)。
+下载文件名：`DeepResValue-0.1.82-win64-unsigned.zip`（388,060,142 B）。zip 内包含安装器、`安装说明.txt` 与包内校验清单 `SHA256SUMS.txt`。
 
-> 只从上述两个渠道下载。第三方站点转发的安装包无法保证未被篡改。
+> 下载后先校验，再解压；只从官方渠道下载。不要从第三方转存站获取安装包。
 
-## 2. 校验（建议做，30 秒）
+## 2. 校验（安装前必做）
 
 在下载目录打开 PowerShell：
 
 ```powershell
-Get-FileHash .\DeepResValue-0.1.38-setup.exe -Algorithm SHA256
+Get-FileHash .\DeepResValue-0.1.82-win64-unsigned.zip -Algorithm SHA256
 ```
 
-把输出的哈希与 [RELEASES.md](../../RELEASES.md) 中该版本的值逐字比对。**不一致就不要安装**，重新下载或换渠道。
+输出应与下表**逐字一致**（不区分大小写）：
+
+`F42B7A92AD09E2298E64117A7E04CD9578B0889247328475B78070A729C59B66`
+
+若不一致：**不要解压或运行，删除文件并重新下载**。zip 的校验值也在 [RELEASES.md](../../RELEASES.md) 和 Release 附带的 `SHA256SUMS.txt` 中。
+
+解压后还可再校验包内安装器：
+
+```powershell
+Get-FileHash .\DeepResValue-0.1.82-setup.exe -Algorithm SHA256
+```
+
+应为 `F79A0F55195E08EE9FA3B0009BD8F7D7CF3960F48FAC4259314658D5D424258C`，与包内 `SHA256SUMS.txt` 的安装器一行一致。
 
 ## 3. 系统要求
 
 | 项 | 要求 |
 |----|------|
-| 操作系统 | Windows 10（1809 及以上）/ Windows 11 |
-| 架构 | x64 |
+| 操作系统 | Windows 10 / Windows 11，64 位 |
+| 架构 | x64（Intel / AMD）；Windows on ARM 可运行 x64 版但尚未验证 |
 | 内存 | 建议 8 GB（最低 4 GB） |
-| 磁盘 | 约 2 GB 可用空间（安装包约 517 MB，安装后更大） |
+| 磁盘 | 安装后约占 1.3 GB，请预留约 3 GB 可用空间 |
 | 网络 | 必须联网；需能访问 `deepresvalue.com` |
-| 权限 | 普通用户即可安装（按用户安装，不需要管理员） |
+| 权限 | 普通用户即可安装（按当前用户安装，不需要管理员） |
 
-## 4. 安装
+## 4. 安装前：备份并彻底卸载旧版本
 
-1. 双击安装包。
-2. **SmartScreen 提示**：因为安装包**未做代码签名**，Windows 会显示"Windows 已保护你的电脑"。
-   点 **更多信息** → **仍要运行**。这是预期行为，不是安装包损坏。
-3. 选择安装目录（默认按用户安装，可改路径）。
-4. 等待完成。安装程序**不会**自动启动应用（避免安装脚本替你做事），请从开始菜单或桌面快捷方式启动。
+**0.1.82 不要直接覆盖安装。** 旧版本的运行时、缓存和界面文件不会因覆盖安装而全部清除，可能导致「新版本号 + 旧界面」或旧问题继续生效。
 
-> 若企业环境有应用白名单/杀软策略，可能需要在策略侧放行该安装包；平台不提供绕过系统安全策略的方法。
+1. 退出旧版，备份你的本机工作区文件与需要保留的本地资料。
+2. 在 Windows「设置 → 应用 → 已安装的应用」中卸载旧版 DeepResValue，并等待卸载完成。
+3. 确认旧版程序已退出、旧安装目录不再运行。若曾改动安装路径，或卸载后仍有旧版残留，请按 zip 内 **`安装说明.txt` 第 1–2 节**彻底清理后再继续。
 
-## 5. 首次启动
+> 正式交付物请保存在云端会话/产物中；卸载可能与本机缓存、索引或本地应用数据相关，不要依赖卸载替你保留本机文件。
 
-1. 启动 DeepResValue。
-2. 用**与网页端相同的账号**登录。
-3. 选择**工作区目录**——这是本机执行时的默认工作目录，也是你放本机文件的地方。
-   之后可在设置里更换；换目录不会移动已有文件。
-4. 进入主界面。左侧是会话，中间是对话，右侧是文件与产物。
+## 5. 安装
 
-## 6. 升级
+1. 将 zip 完整解压到一个空目录（不要在压缩软件的预览窗口中直接运行 exe）。
+2. 双击 `DeepResValue-0.1.82-setup.exe`。
+3. **SmartScreen 提示**：因为安装包**未取得代码签名证书**，Windows 会显示「Windows 已保护你的电脑」，发布者显示「未知发布者」。确认 SHA256 一致后，由你决定是否点 **更多信息 → 仍要运行**。这是未签名构建的正常提示，不是文件损坏。
+4. 按安装器提示完成安装。默认安装为「仅当前用户」，默认目录为 `%LOCALAPPDATA%\Programs\DeepResValue`，无需管理员权限。
+5. 安装完成后，从开始菜单或桌面快捷方式启动，使用与网页端相同的账号登录。
 
-- 应用内升级：**设置 → 账号页底部「软件更新」**。
-- 也可以直接下载新版本安装包覆盖安装；安装目录会被复用，工作区文件不受影响。
-- 升级不需要重新登录。
+> 平台不会要求你关闭 Microsoft Defender / SmartScreen、删除「来自 Internet」标记或绕过 UAC；也不使用自签名证书冒充正式签名。若企业安全策略阻止运行，请联系你的管理员，由策略侧决定是否放行。
 
-## 7. 卸载
+## 6. 首次启动
 
-- 方式一：Windows **设置 → 应用 → 已安装的应用 → DeepResValue → 卸载**。
-- 方式二：安装目录下的 `Uninstall DeepResValue.exe`。
+1. 启动 DeepResValue，用网页端同一账号登录。
+2. 选择**工作区目录**：这是本机执行时的默认工作目录，也是本机文件的存放位置；之后可在设置中更换，换目录不会移动已有文件。
+3. 默认不会在你的电脑上执行任务；只有你在界面中显式选择「本机执行」并按提示授权后，才会在本机操作。
 
-**卸载会删掉什么、不会删掉什么**：
+## 7. 升级
 
-| 对象 | 卸载后 |
-|------|--------|
-| 程序文件、内置运行时 | 删除 |
-| 应用配置与会话缓存（用户数据目录） | 可能保留，可手动清理 |
-| **你的工作区目录（本机文件）** | **不会删除** |
-| 云端会话与产物 | 不受影响，重新登录即可见 |
+- **没有自动更新，也没有应用内自动升级。** 客户端不会静默下载或安装新版本。
+- 新版本发布后，请回到 [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases) 或官网下载页手动下载新的压缩包。
+- 升级同样要先校验、备份工作区、彻底卸载旧版本，再安装新版本；**不要覆盖安装**。不要复用旧版的运行时、缓存或登录态，重新登录即可访问云端会话与产物。
 
-## 8. 常见安装问题
+## 8. 卸载
+
+- 在 Windows「设置 → 应用 → 已安装的应用」中找到 DeepResValue 并卸载；或运行安装目录中的卸载程序。
+- 卸载会移除程序文件、内置运行时，并可能清理本机缓存与本地文件索引；**本机工作区文件请事先备份，不要假定卸载会保留它们**。
+- 云端会话、正式产物与账号数据不受本机卸载影响，重新登录后可继续查看。
+- 若卸载后仍有本机应用配置残留，可在确认路径无误后手动清理；自定义安装目录需自行确认只含 DeepResValue 再处理。
+
+## 9. 常见安装问题
 
 | 现象 | 处理 |
 |------|------|
-| SmartScreen 拦截 | 更多信息 → 仍要运行（见第 4 节） |
-| 杀软报毒/隔离 | 加入信任后重装；如仍被隔离，用官方渠道重新下载并核对 SHA256 |
-| 安装到一半失败 | 检查磁盘空间与安装目录权限；关闭占用该目录的程序后重试 |
-| 启动后白屏/卡在加载 | 检查网络能否访问 `deepresvalue.com`；重启应用；仍不行看 [FAQ](./faq.zh.md) |
-| 安装包哈希不一致 | 不要安装，重新下载 |
+| SmartScreen 拦截 | 先核对 SHA256；确认一致后，由你决定是否点「更多信息 → 仍要运行」 |
+| 杀毒软件报毒/隔离 | 未签名包可能被终端策略拦截；先确认来源与 SHA256。不要关闭防护，必要时联系管理员 |
+| 解压或安装到一半失败 | 检查磁盘空间、解压目录与安装目录权限，关闭占用程序后重试 |
+| 启动后白屏/卡在加载 | 检查能否访问 `deepresvalue.com` 与网络代理设置；重启应用；仍不行看 [FAQ](./faq.zh.md) |
+| 哈希不一致 | 不要安装；删除并从官方入口重新下载 |
+| 新版本界面没有变化或行为异常 | 可能是覆盖安装的旧版残留；备份后彻底卸载并按本页重新安装 |
+
+更详细的 Agent/人工安装步骤、旧版清理核对清单与故障处理，见 zip 内 `安装说明.txt`。本页与随包说明冲突时，以该版本随包说明为准。
 
 ---
 
-相关文档：[本地执行与隐私](./local-execution.zh.md) · [常见问题](./faq.zh.md) · [桌面端总览](./README.md)
+相关文档：[本地执行与隐私](./local-execution.zh.md) · [常见问题](./faq.zh.md) · [桌面端总览](./README.md) · [0.1.82 发布说明](./release-notes/v0.1.82.md)
 
 
 ---
 
 # docs/desktop/install.en.md
 
-# Desktop Install & Upgrade (Windows)
+# Desktop Download, Verify & Install (Windows x64)
+
+> This page covers the **Windows x64 · 0.1.82 unsigned archive**. The GitHub Releases in this repository currently host only the Windows x64 archive. For macOS, follow the [official download page](https://deepresvalue.com/download).
 
 ## 1. Download
 
-| Channel | Address |
+| Channel | Purpose |
 |---------|---------|
-| GitHub Releases (recommended, verifiable) | <https://github.com/ZhangMochen1314/deepresvalue/releases/latest> |
-| Official website | <https://deepresvalue.com/> |
+| [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) | Download `DeepResValue-0.1.82-win64-unsigned.zip` and `SHA256SUMS.txt` |
+| [Release & checksum index](../../RELEASES.md) | Current public version, size, SHA256 and release notes |
+| [Official download page](https://deepresvalue.com/download) | Official entry point and availability of other published platforms; follow what the page shows |
 
-The file is named like `DeepResValue-<version>-setup.exe`. The current public version, size, and SHA256 are listed in [RELEASES.md](../../RELEASES.md).
+File: `DeepResValue-0.1.82-win64-unsigned.zip` (388,060,142 B). The zip contains the installer, `安装说明.txt` (installation notes) and an inner `SHA256SUMS.txt` for the extracted files.
 
-> Download only from the two channels above. Mirrors operated by third parties cannot guarantee the installer was not tampered with.
+> Verify before extracting or running. Download only from official channels, not from third-party mirrors.
 
-## 2. Verify (recommended, 30 seconds)
+## 2. Verify (required before installing)
 
 In the download folder, open PowerShell:
 
 ```powershell
-Get-FileHash .\DeepResValue-0.1.38-setup.exe -Algorithm SHA256
+Get-FileHash .\DeepResValue-0.1.82-win64-unsigned.zip -Algorithm SHA256
 ```
 
-Compare the output character by character with the value for that version in [RELEASES.md](../../RELEASES.md). **If it does not match, do not install** — download again or switch channels.
+The output must match this value (case-insensitive):
+
+`F42B7A92AD09E2298E64117A7E04CD9578B0889247328475B78070A729C59B66`
+
+If it does not match, **do not extract or run it** — delete it and download again. The same archive checksum is listed in [RELEASES.md](../../RELEASES.md) and in the Release's `SHA256SUMS.txt`.
+
+Optionally verify the extracted installer as well:
+
+```powershell
+Get-FileHash .\DeepResValue-0.1.82-setup.exe -Algorithm SHA256
+```
+
+It should be `F79A0F55195E08EE9FA3B0009BD8F7D7CF3960F48FAC4259314658D5D424258C`, matching the installer line inside the bundled `SHA256SUMS.txt`.
 
 ## 3. System Requirements
 
 | Item | Requirement |
 |------|-------------|
-| OS | Windows 10 (1809 or later) / Windows 11 |
-| Architecture | x64 |
+| OS | Windows 10 / Windows 11, 64-bit |
+| Architecture | x64 (Intel / AMD); x64 emulation on Windows on ARM has not been verified |
 | Memory | 8 GB recommended (4 GB minimum) |
-| Disk | ~2 GB free (installer ~517 MB; installed size is larger) |
+| Disk | ~1.3 GB installed; allow about 3 GB of free space |
 | Network | Required; `deepresvalue.com` must be reachable |
-| Privileges | Standard user (per-user install, no administrator needed) |
+| Privileges | Standard user (per-user installation, no administrator needed) |
 
-## 4. Install
+## 4. Before Installing: Back Up and Remove Old Versions Completely
 
-1. Double-click the installer.
-2. **SmartScreen prompt**: the installer is **not code-signed**, so Windows shows "Windows protected your PC".
-   Click **More info** → **Run anyway**. This is expected, not a corrupted installer.
-3. Choose the install directory (per-user by default; the path can be changed).
-4. Wait for completion. The installer does **not** auto-launch the app — start it from the Start menu or the desktop shortcut.
+**Do not install 0.1.82 over an older build.** An over-install may leave old runtime files, caches and UI assets behind, producing a mixed "new version number, old interface" state or old defects.
 
-> In environments with application allowlists or endpoint protection, the installer may need to be allowed by policy. The platform does not provide a way to bypass system security policies.
+1. Quit the old app and back up your local workspace files and any local data you need.
+2. Uninstall the old DeepResValue via Windows **Settings → Apps → Installed apps**, and wait for it to finish.
+3. Confirm the old app has exited and its old installation folder is no longer in use. If you used a custom location or leftovers remain, follow sections 1–2 of the bundled `安装说明.txt` to clean them completely before continuing.
 
-## 5. First Launch
+> Keep final deliverables in cloud sessions/artifacts. Uninstalling may affect local caches, indexes or application data; do not rely on uninstall to preserve local files.
 
-1. Start DeepResValue.
-2. Sign in with the **same account you use on the web**.
-3. Choose a **workspace directory** — the default working directory for local execution and where your local files live.
-   You can change it later in settings; changing it does not move existing files.
-4. You land in the main UI: sessions on the left, conversation in the middle, files and artifacts on the right.
+## 5. Install
 
-## 6. Upgrade
+1. Extract the whole zip into an empty folder (do not run the exe directly from a zip preview).
+2. Run `DeepResValue-0.1.82-setup.exe`.
+3. **SmartScreen prompt**: the installer is **not code-signed**, so Windows shows "Windows protected your PC" and publisher "Unknown publisher". After you verify the SHA256, you decide whether to click **More info → Run anyway**. This is expected for an unsigned build, not a corrupted installer.
+4. Follow the installer. The default is a per-user install under `%LOCALAPPDATA%\Programs\DeepResValue`; no administrator rights are required.
+5. When setup completes, start DeepResValue from the Start menu or desktop shortcut and sign in with the same account you use on the web.
 
-- In-app: **Settings → bottom of the Account page → Software Update**.
-- Or download the new installer and install over the old one; the install directory is reused and workspace files are untouched.
-- Upgrading does not require signing in again.
+> The platform will never ask you to turn off Microsoft Defender/SmartScreen, strip the "downloaded from the Internet" marker, or bypass UAC, and it does not use a self-signed certificate to pose as a signed build. If your organization's security policy blocks the app, ask your administrator to decide whether to allow it.
 
-## 7. Uninstall
+## 6. First Launch
 
-- Option 1: Windows **Settings → Apps → Installed apps → DeepResValue → Uninstall**.
-- Option 2: `Uninstall DeepResValue.exe` in the install directory.
+1. Start DeepResValue and sign in with your web account.
+2. Choose a **workspace directory** — the default working directory for local execution and where local files live. You can change it in settings later; changing it does not move existing files.
+3. Nothing runs on your computer by default. Local execution happens only after you explicitly select it and grant permission in the UI.
 
-**What is removed and what is not**:
+## 7. Upgrade
 
-| Item | After uninstall |
-|------|-----------------|
-| Program files and bundled runtime | Removed |
-| App configuration and session cache (user data) | May remain; can be cleaned manually |
-| **Your workspace directory (local files)** | **Not removed** |
-| Cloud sessions and artifacts | Unaffected; sign in again to see them |
+- **There is no auto-update and no in-app updater.** The client does not silently download or install new versions.
+- When a new version is published, download the new archive manually from [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases) or the official download page.
+- Verify it, back up your workspace, completely uninstall the old version, then install the new one. **Do not install over the old build** and do not reuse the old runtime, cache or sign-in state. Sign in again to reach cloud sessions and artifacts.
 
-## 8. Common Installation Issues
+## 8. Uninstall
+
+- Uninstall DeepResValue from Windows **Settings → Apps → Installed apps**, or run the uninstaller in its installation folder.
+- Uninstall removes program files and the bundled runtime and may clear local caches and the local file index. **Back up local workspace files beforehand; do not assume they survive uninstall.**
+- Cloud sessions, final artifacts and account data are unaffected by uninstalling the desktop app; sign in again to continue.
+- If local app configuration remains, clean it manually only after confirming the path. For a custom installation folder, first confirm it contains only DeepResValue.
+
+## 9. Common Installation Issues
 
 | Symptom | What to do |
 |---------|------------|
-| SmartScreen blocks the installer | More info → Run anyway (see section 4) |
-| Antivirus flags/quarantines it | Add an exception and reinstall; if it persists, re-download from the official channel and verify SHA256 |
-| Install fails halfway | Check free disk space and directory permissions; close programs using that directory and retry |
-| Blank window / stuck loading after launch | Check that `deepresvalue.com` is reachable; restart the app; otherwise see [FAQ](./faq.en.md) |
-| Hash mismatch | Do not install; download again |
+| SmartScreen blocks the installer | Verify SHA256 first; once it matches, you decide whether to use "More info → Run anyway" |
+| Antivirus flags/quarantines it | Unsigned builds may be blocked by endpoint policy; confirm the source and SHA256. Do not disable protection; contact your administrator if needed |
+| Extraction or install fails midway | Check disk space and permissions, close programs using the folder and retry |
+| Blank window / endless loading | Check that `deepresvalue.com` and your proxy settings work; restart the app; see the [FAQ](./faq.en.md) |
+| Hash mismatch | Do not install; delete the download and fetch it again from the official channel |
+| New version looks unchanged or behaves oddly | Old files from an over-install may remain; back up, remove completely, and reinstall as described here |
+
+The bundled `安装说明.txt` contains the detailed manual/agent installation steps and checklist. If this page and the bundled notes differ, the notes shipped with that version take precedence.
 
 ---
 
-Related: [Local Execution & Privacy](./local-execution.en.md) · [FAQ](./faq.en.md) · [Desktop Overview](./README.md)
+Related: [Local Execution & Privacy](./local-execution.en.md) · [FAQ](./faq.en.md) · [Desktop Overview](./README.md) · [0.1.82 release notes](./release-notes/v0.1.82.md)
 
 
 ---
@@ -4430,19 +4466,19 @@ Related: [Install & Upgrade](./install.en.md) · [FAQ](./faq.en.md) · [Platform
 
 **Q：安装时 Windows 提示"Windows 已保护你的电脑"，是不是安装包有问题？**
 A：不是。安装包**未做代码签名**，SmartScreen 对未签名程序一律拦截。点 **更多信息 → 仍要运行** 即可。
-如果你不放心，先按 [安装文档](./install.zh.md#2-校验建议做30-秒) 核对 SHA256。
+如果你不放心，先按 [安装文档](./install.zh.md) 核对 SHA256。
 
 **Q：杀毒软件把安装包隔离了怎么办？**
-A：先把该文件加入信任后重新安装。若反复被隔离，请重新下载并核对 SHA256；哈希一致仍被拦，说明是本机安全策略所致，平台不会提供绕过手段。
+A：先确认下载来源并核对 SHA256。未签名程序可能被杀毒软件或终端安全策略拦截；不要为此关闭防护，是否放行由你或你的管理员按本机安全策略决定。若哈希不一致，删除文件并重新下载。
 
 **Q：需要管理员权限吗？**
 A：不需要。默认按用户安装。只有少数"安装系统级依赖"的本机任务会触发 UAC。
 
 **Q：安装包有多大？装完占多少空间？**
-A：当前版本安装包约 517 MB（含内置运行时）；安装后建议预留 2 GB 左右。
+A：当前 Windows x64 压缩包约 388 MB（内含约 389 MB 的安装器与运行时）；安装后约占 1.3 GB，建议预留约 3 GB 磁盘空间。
 
 **Q：支持 macOS / Linux 吗？**
-A：当前公开版本只提供 Windows x64 安装包。其他平台请先用网页端或小程序端。
+A：**本仓库的 GitHub Release 当前只托管 Windows x64 压缩包**。其他平台（包括 macOS）是否提供桌面端、提供哪些架构，以[官网下载页](https://deepresvalue.com/download)实际显示为准；当前没有桌面端包的平台可先用网页端或小程序端。
 
 ---
 
@@ -4489,17 +4525,16 @@ A：可以。长任务以作业形式运行，可看进度、看输出、随时�
 ## 升级与卸载
 
 **Q：怎么升级？**
-A：设置 → 账号页底部「软件更新」；或下载新安装包覆盖安装。升级不需要重新登录，工作区文件不受影响。
+A：**没有应用内自动更新或自动升级。** 请回到 [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases) 或官网下载新版压缩包，校验后先备份工作区、彻底卸载旧版本，再安装新版本；**不要直接覆盖安装**。重新登录即可访问云端会话与产物。详见[安装文档](./install.zh.md)。
 
 **Q：升级失败怎么办？**
-A：先完全退出应用再重试；仍失败就手动下载最新安装包覆盖安装。你的会话与工作区文件不受影响。
+A：先完全退出应用，备份本机资料；确认新包哈希正确。若因旧版残留导致异常，请按压缩包内 `安装说明.txt` 彻底清理旧版后重新安装，不要反复覆盖安装。
 
 **Q：卸载会删掉我的文件吗？**
-A：不会删工作区里的文件。卸载会删除程序文件与内置运行时；用户数据目录可能保留，可手动清理。
-云端会话与产物不受影响，重新登录即可见。
+A：云端会话、产物与账号数据不受影响，重新登录仍可查看。卸载会移除程序文件、内置运行时，并可能清理本机缓存、本地文件索引或应用数据；**本机工作区文件请事先备份，不要假定卸载会保留它们**。
 
 **Q：卸载后还有残留吗？**
-A：可能有：用户数据目录（配置与会话缓存）以及你自己的工作区文件。前者可手动删除，后者是你自己的数据，平台不会替你删。
+A：可能有应用配置、缓存或本机工作区文件。请先确认路径和内容，再按压缩包内 `安装说明.txt` 与[安装文档](./install.zh.md)决定是否清理；不要删除来源不明的目录。
 
 ---
 
@@ -4516,7 +4551,7 @@ A：云端存储，随账号同步；工作区里的本机文件不构成持久�
 
 ---
 
-**没找到答案？** 先在 [文档中心](../README.md) 搜索；仍未解决请通过官网的反馈渠道联系我们，并附上：版本号、Windows 版本、复现步骤、日志文件。
+**没找到答案？** 先在 [文档中心](../README.md) 搜索；仍未解决请通过官网的反馈渠道联系我们，并附上：版本号、操作系统版本、复现步骤、日志文件。
 
 
 ---
@@ -4529,19 +4564,19 @@ A：云端存储，随账号同步；工作区里的本机文件不构成持久�
 
 **Q: Windows shows "Windows protected your PC" when I run the installer. Is it broken?**
 A: No. The installer is **not code-signed**, so SmartScreen blocks it by default. Click **More info → Run anyway**.
-If you would rather verify first, compare the SHA256 as described in the [install guide](./install.en.md#2-verify-recommended-30-seconds).
+If you would rather verify first, compare the SHA256 as described in the [install guide](./install.en.md).
 
 **Q: My antivirus quarantined the installer.**
-A: Add an exception and reinstall. If it keeps getting quarantined, re-download from the official channel and verify the SHA256; if the hash matches and it is still blocked, the cause is your local security policy — the platform does not provide ways to bypass it.
+A: First confirm the download source and verify the SHA256. An unsigned app may be blocked by antivirus or endpoint security policy; do not disable protection for it. Whether to allow it is a decision for you or your administrator under your local security policy. If the hash does not match, delete the file and download it again.
 
 **Q: Do I need administrator rights?**
 A: No. The default install is per-user. Only a few local tasks (installing system-level dependencies) trigger UAC.
 
 **Q: How large is the installer?**
-A: About 517 MB for the current version (bundled runtime included); allow roughly 2 GB of free disk after installation.
+A: The current Windows x64 archive is about 388 MB (it contains a ~389 MB installer with the bundled runtime). The installed app takes about 1.3 GB; allow roughly 3 GB of free disk space.
 
 **Q: Is macOS / Linux supported?**
-A: The current public release is Windows x64 only. On other platforms, use the web or mini-program surface.
+A: **The GitHub Releases in this repository currently host only the Windows x64 archive.** Availability of desktop clients on other platforms (including macOS) and their architectures follows what the [official download page](https://deepresvalue.com/download) actually shows. Where no desktop package is available yet, use the web or mini-program surface.
 
 ---
 
@@ -4588,17 +4623,16 @@ A: Yes. Long tasks run as jobs with progress, output, and stop controls; closing
 ## Upgrade and Uninstall
 
 **Q: How do I upgrade?**
-A: Settings → bottom of the Account page → Software Update; or download the new installer and install over the old one. Upgrading requires no re-login and does not affect workspace files.
+A: **There is no auto-update and no in-app updater.** Download the new archive manually from [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases) or the official download page, verify it, back up your workspace, completely uninstall the old version, then install the new one. **Do not install over the old build.** Sign in again to access cloud sessions and artifacts. See the [install guide](./install.en.md).
 
 **Q: The upgrade failed.**
-A: Fully quit the app and retry; if it still fails, download the latest installer manually and install over. Sessions and workspace files are unaffected.
+A: Fully quit the app and back up local data, and confirm the new archive's hash. If leftovers from an old build cause problems, clean up completely as described in the bundled `安装说明.txt` and reinstall; do not repeatedly over-install.
 
 **Q: Will uninstalling delete my files?**
-A: Not your workspace files. Uninstall removes program files and the bundled runtime; the user-data directory may remain and can be cleaned manually.
-Cloud sessions and artifacts are unaffected — sign in again to see them.
+A: Cloud sessions, artifacts and account data are unaffected; sign in again to reach them. Uninstall removes program files and the bundled runtime and may clear local caches, the local file index or app data. **Back up local workspace files beforehand; do not assume uninstall preserves them.**
 
 **Q: Any leftovers after uninstall?**
-A: Possibly: the user-data directory (config and session cache) and your own workspace files. The former can be deleted manually; the latter is your data and the platform will not delete it for you.
+A: App configuration, caches or local workspace files may remain. Confirm the path and contents first, then decide whether to clean them as described in the bundled `安装说明.txt` and the [install guide](./install.en.md). Do not delete folders whose origin you cannot confirm.
 
 ---
 
@@ -4615,7 +4649,64 @@ A: Cloud storage, synced with your account. Local files in your workspace are no
 
 ---
 
-**Still stuck?** Search the [documentation hub](../README.md) first; if that does not help, contact us through the official website with: version, Windows version, reproduction steps, and log files.
+**Still stuck?** Search the [documentation hub](../README.md) first; if that does not help, contact us through the official website with: version, operating-system version, reproduction steps, and log files.
+
+
+---
+
+# docs/desktop/release-notes/v0.1.82.md
+
+# DeepResValue Desktop 0.1.82
+
+> **状态：公开测试版 · 未签名 · 无自动更新。** 本版本在 GitHub Releases 托管 Windows x64 未签名压缩包；macOS 等其他平台的获取方式以[官网下载页](https://deepresvalue.com/download)为准，不在本次 Release 资产中。
+
+**发布日期**：2026-12-17（构建）；GitHub Release 上架于 2026-12-18
+**平台**：Windows 10 / 11 x64
+**GitHub Release**：<https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82>
+
+## 下载资产（GitHub Release）
+
+| 文件 | 大小 | SHA256 |
+|------|------|--------|
+| `DeepResValue-0.1.82-win64-unsigned.zip` | 388,060,142 B | `F42B7A92AD09E2298E64117A7E04CD9578B0889247328475B78070A729C59B66` |
+| `SHA256SUMS.txt` | 校验清单 | 与 zip 的 SHA256 一致 |
+
+zip 内含三件套：`DeepResValue-0.1.82-setup.exe`、`安装说明.txt`、`SHA256SUMS.txt`。
+
+- 安装器：`DeepResValue-0.1.82-setup.exe`
+- 安装器大小：388,630,146 B
+- 安装器 SHA256：`F79A0F55195E08EE9FA3B0009BD8F7D7CF3960F48FAC4259314658D5D424258C`
+- 签名状态：**未签名**。SmartScreen 提示点 **更多信息 → 仍要运行**；请先校验哈希，不要关闭系统安全防护。
+
+校验命令与说明见 [RELEASES.md](../../../RELEASES.md) 和 [Windows 安装文档](../install.zh.md)。
+
+## 本次更新
+
+### 计费与上下文更一致
+
+- 修复长会话触发上下文压缩后可能重复计费的问题：被摘要覆盖的历史用户消息不再被永久豁免，计费与实际保留在上下文中的内容保持一致。
+- 同步修正上下文压缩后的历史消息合并与展示逻辑，摘要前后的对话记录显示完整、计费口径一致。
+
+### 安装与升级要点
+
+- **先彻底卸载旧版本，不要覆盖安装**：旧版本残留的运行时、缓存与界面文件可能导致新旧版本混合。请先备份工作区文件，按压缩包内 `安装说明.txt` 完成清理后再安装 0.1.82。
+- **没有自动更新 / 应用内自动升级**：后续版本仍需从官方入口手动下载、校验并安装。
+- 仅提供 Windows x64 安装包；安装后约占 1.3 GB，建议预留 3 GB 磁盘空间。
+- 安装为当前用户，普通用户权限即可，不需要管理员权限。
+
+## 签名与安全提示
+
+当前尚未取得代码签名证书（Authenticode）。首次运行会出现「Windows 已保护你的电脑」，发布者显示「未知发布者」，部分安全软件可能拦截未签名程序。这是未签名构建的正常提示，不代表安装包损坏；确认 SHA256 一致后，由你决定是否放行。平台不提供绕过 SmartScreen / Defender / UAC 的脚本，也不使用自签名证书冒充正式签名。
+
+## Known issues / 已知问题
+
+- 安装包与压缩包均未做代码签名，首次运行会触发 SmartScreen 提示。
+- 本版本必须先清理旧版本再安装，不支持直接覆盖升级。
+- 无自动更新。
+
+## English
+
+DeepResValue Desktop 0.1.82 is an **unsigned public beta for Windows x64**. The GitHub Release hosts only `DeepResValue-0.1.82-win64-unsigned.zip` (388,060,142 bytes; SHA256 `F42B7A92AD09E2298E64117A7E04CD9578B0889247328475B78070A729C59B66`) and its `SHA256SUMS.txt`. Verify the archive before extracting; the bundled installer hash is `F79A0F55195E08EE9FA3B0009BD8F7D7CF3960F48FAC4259314658D5D424258C`. This release fixes duplicate billing after context compression and keeps summarized conversation history and billing consistent. **Uninstall older versions completely before installing 0.1.82 — do not install over them.** There is no auto-update or in-app updater; download, verify and install future versions manually. SmartScreen shows "More info → Run anyway" for this unsigned build; verify the hash and never disable security protections.
 
 
 ---
@@ -4623,6 +4714,8 @@ A: Cloud storage, synced with your account. Local files in your workspace are no
 # docs/desktop/release-notes/v0.1.38.md
 
 # DeepResValue Desktop 0.1.38
+
+> **历史存档：0.1.38 从未在 GitHub Releases 发布。** 本页仅保留历史版本说明，二进制不提供下载。当前公开版本见 [0.1.82 发布说明](./v0.1.82.md) 与 [RELEASES.md](../../../RELEASES.md)。
 
 **发布日期**：2026-11-23
 **平台**：Windows x64
@@ -4656,7 +4749,7 @@ A: Cloud storage, synced with your account. Local files in your workspace are no
 3. 双击安装；SmartScreen 提示点「更多信息 → 仍要运行」。
 4. 首次启动用网页端同一账号登录，选择工作区目录。
 
-详见 [安装与升级](../../docs/desktop/install.zh.md)。
+详见 [安装与升级](../install.zh.md)。
 
 ## 升级
 
@@ -4666,7 +4759,7 @@ A: Cloud storage, synced with your account. Local files in your workspace are no
 ## 已知问题
 
 - 安装包未做代码签名，首次运行必然触发 SmartScreen 提示（这是当前发布策略，不是缺陷）。
-- 卸载不删除工作区文件，也不会清理全部用户数据目录（见 [FAQ](../../docs/desktop/faq.zh.md)）。
+- 卸载不删除工作区文件，也不会清理全部用户数据目录（见 [FAQ](../faq.zh.md)）。
 
 ## English
 
@@ -5095,50 +5188,62 @@ Stating what we do **not** do matters more than listing features:
 
 # 版本发布 / Releases
 
-桌面端的公开版本记录。安装包托管在 [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases)，
-**应用内升级仍走产品自身的更新通道**——GitHub 只是手动下载镜像，不影响已安装用户的自动更新。
+桌面端的公开版本记录。安装包二进制托管在 [GitHub Releases](https://github.com/ZhangMochen1314/deepresvalue/releases)，**本仓库的 git 历史只保存文档与图片，不保存安装包**。
 
-| 版本 | 日期 | 安装包 | 大小 | SHA256 |
-|------|------|--------|------|--------|
-| [0.1.38](./docs/desktop/release-notes/v0.1.38.md) | 2026-11-23 | `DeepResValue-0.1.38-setup.exe` | 541,747,616 B（约 517 MB） | `34cf4d209c30a3d8d8112fce8de4962f364cfca1bb218c68ea28c5d39c65387e` |
+## 当前公开版本：0.1.82
 
-> 校验方式：`Get-FileHash .\DeepResValue-0.1.38-setup.exe -Algorithm SHA256`，与上表逐字比对。
+- **发布日期**：2026-12-17（构建）；GitHub Release 上架于 2026-12-18
+- **签名状态**：未签名（unsigned）；无自动更新
+- **本仓库托管**：Windows x64 压缩包（其余平台见官网下载页）
+- **发布说明**：[v0.1.82](docs/desktop/release-notes/v0.1.82.md)
+
+| 平台 | 文件 | 大小 | SHA256 |
+|------|------|------|--------|
+| Windows x64 | [`DeepResValue-0.1.82-win64-unsigned.zip`](https://github.com/ZhangMochen1314/deepresvalue/releases/download/v0.1.82/DeepResValue-0.1.82-win64-unsigned.zip) | 388,060,142 B | `F42B7A92AD09E2298E64117A7E04CD9578B0889247328475B78070A729C59B66` |
+
+同一 Release 还提供 [`SHA256SUMS.txt`](https://github.com/ZhangMochen1314/deepresvalue/releases/download/v0.1.82/SHA256SUMS.txt)，用于校验下载到的压缩包本身。
+
+### 压缩包里有什么
+
+- `DeepResValue-0.1.82-setup.exe`：Windows 安装器（388,630,146 B，SHA256 `F79A0F55195E08EE9FA3B0009BD8F7D7CF3960F48FAC4259314658D5D424258C`）
+- `安装说明.txt`：安装、卸载、校验与注意事项
+- `SHA256SUMS.txt`：包内安装器与说明文件的校验值（校验的是包内文件，不是外层 zip）
+
+### 校验（下载后、安装前）
+
+```powershell
+# 1. 校验压缩包：输出应与 RELEASES.md / Release 附带的 SHA256SUMS.txt 一致
+Get-FileHash .\DeepResValue-0.1.82-win64-unsigned.zip -Algorithm SHA256
+
+# 2. 解压后校验安装器：输出应与包内 SHA256SUMS.txt 中的安装器一行一致
+Get-FileHash .\DeepResValue-0.1.82-setup.exe -Algorithm SHA256
+```
+
+**哈希不一致就不要解压运行或安装**，删除文件后从官方渠道重新下载。
+
+## 安装前必读
+
+- **不要直接覆盖安装旧版本**。0.1.82 要求先备份本机工作区，再彻底卸载旧版本；旧版本留下的运行时、缓存与旧界面文件可能导致版本混合。具体步骤见 [Windows 安装文档](docs/desktop/install.zh.md) 与压缩包内的 `安装说明.txt`。
+- **未取得代码签名证书**。Windows 首次运行会显示「Windows 已保护你的电脑 / 未知发布者」，确认 SHA256 一致后由你决定是否点 **更多信息 → 仍要运行**。本平台不会要求你关闭 Defender/SmartScreen 或用脚本绕过系统安全提示，也不提供自签名证书冒充正式签名。
+- **没有自动更新**。客户端不包含应用内自动更新，新版本需要回到官方渠道手动下载、校验并安装。
+- **其他平台**：产品官网下载页同时提供其他已公开平台版本的获取方式，以官网页面实际显示为准。本仓库的 GitHub Release 当前只托管 Windows x64 压缩包。
+
+## 下载入口
+
+- GitHub Releases（本仓库的安装包）：<https://github.com/ZhangMochen1314/deepresvalue/releases>
+- 官方网站：<https://deepresvalue.com/download>
+
+只从官方入口下载。第三方转发的安装包无法保证未被篡改。本仓库的文档与代码采用 [CC BY 4.0](LICENSE)；该许可不适用于安装包，安装包可免费使用，但未经许可不得再分发或逆向工程。
 
 ---
 
-## 0.1.38（2026-11-23）
-
-**这次更新做了什么**：精简设置页——移除只读的「本机环境」页（对用户没有可操作价值），
-把「软件更新」并入账号页；导航项由 6 项减为 5 项。其余能力不变。
-
-- 安装/升级方式不变，工作区文件不受影响
-- 已安装用户可通过 **设置 → 账号页底部「软件更新」** 升级
-
-完整说明：[release-notes/v0.1.38.md](./docs/desktop/release-notes/v0.1.38.md)
-
----
-
-## 关于签名
-
-安装包**未做代码签名**。Windows 首次运行会显示 SmartScreen 提示（"Windows 已保护你的电脑"），
-处理方式：**更多信息 → 仍要运行**。这是预期行为，不是文件损坏。
-
-由于未签名，**SHA256 校验是判断安装包真伪的唯一手段**，请务必比对。
-
-## 关于自动更新
-
-- 应用内检查更新与下载走产品自身的更新通道，与 GitHub 无关。
-- 从 GitHub 下载安装的用户，安装后同样走产品更新通道，无需回来手动下载。
-- 本仓库不保存任何安装包二进制（只在 Releases 中挂载），因此仓库可以安全地 `git clone`。
-
----
-
-返回：[首页](./README.md) · [桌面端](./docs/desktop/README.md) · [平台架构](./docs/architecture/README.md) · [文档中心](./docs/README.md)
+返回：[首页](./README.md) · [桌面端](./docs/desktop/README.md) · [文档中心](./docs/README.md)
 
 
 ---
 
 # README.md
+
 <!-- DeepResValue (深度研值) — Public Repository README -->
 <!-- Keywords: AI research assistant, 科研 Agent, SaaS, academic, data analysis -->
 
@@ -5154,7 +5259,7 @@ Stating what we do **not** do matters more than listing features:
 </p>
 
 <p align="center">
-  <a href="https://deepresvalue.com/">Website</a> · <a href="#quick-start">Quick Start</a> · <a href="#documentation">Docs</a> · <a href="LICENSE">License</a>
+  <a href="https://deepresvalue.com/">Website</a> · <a href="#desktop-client">Desktop</a> · <a href="#quick-start">Quick Start</a> · <a href="#documentation">Docs</a> · <a href="LICENSE">License</a>
 </p>
 
 ---
@@ -5174,6 +5279,8 @@ Stating what we do **not** do matters more than listing features:
 ### Zero-Config Full-Stack Environment
 
 All four compute kernels + Word/LaTeX typesetting engine are **pre-configured in the cloud**. No installation, no setup — open your browser and you have a full research environment ready. Works identically on **phone, tablet, and desktop** — one account, synced data, seamless switching.
+
+> **网页端零安装**：打开浏览器即用。桌面端是**可选**的原生客户端，只在需要原生窗口体验或**在本机执行任务**时才需要安装。
 
 ### Four Compute Kernels
 
@@ -5255,7 +5362,40 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 
 ---
 
-## Getting Started & Pricing
+## Desktop Client
+
+**可选的原生桌面客户端（当前本仓库 GitHub Release：Windows x64）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
+并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**（处理本机文件、调用本机软件、
+使用本机环境变量），权限分成「只读 / 工作区读写 / 完全访问」三档，可随时取消。
+
+<p align="center">
+  <a href="docs/desktop/README.md"><strong>桌面端文档</strong></a>
+  &nbsp;·&nbsp;
+  <a href="docs/architecture/platform.zh.md">平台架构</a>
+  &nbsp;·&nbsp;
+  <a href="RELEASES.md">版本与校验</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82">下载 0.1.82</a>
+</p>
+
+> **发布状态（2026-12-18）**：[GitHub Release v0.1.82](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) 已公开 **Windows x64 未签名压缩包** `DeepResValue-0.1.82-win64-unsigned.zip`（388,060,142 B），并附 `SHA256SUMS.txt`。版本、大小与 SHA256 见 [RELEASES.md](RELEASES.md)；其他平台（包括 macOS）的桌面端提供情况以[官网下载页](https://deepresvalue.com/download)实际显示为准。**无自动更新，安装前请先校验并彻底卸载旧版。**
+
+| 你需要什么 | 用哪个端 |
+|------------|----------|
+| 分析、写作、排版、文献检索 | 网页端（零安装，现在就能用） |
+| 原生窗口、系统通知、长时间任务 | 桌面端（Windows x64 已可在 GitHub Release 下载；其他平台以官网为准） |
+| 处理本机文件、调用本机软件、内网资源 | 桌面端 + 显式选择「本机执行」 |
+| 手机上随手用 | 小程序端 / 手机浏览器 |
+
+- 默认**不在你的电脑上执行**任何任务；本机执行需要你在界面上主动选择。
+- 本机文件留在你的电脑上，**不是持久化数据**；正式交付物需回传云端才能跨设备查看。
+- 桌面端**未取得代码签名证书**，首次运行会有 SmartScreen 提示（确认 SHA256 后由你决定是否点「更多信息 → 仍要运行」）；没有自动更新或应用内自动升级。
+
+详细文档：[安装与升级](docs/desktop/install.zh.md) · [本地执行与隐私](docs/desktop/local-execution.zh.md) · [常见问题](docs/desktop/faq.zh.md)
+
+---
+
+## Quick Start & Pricing
 
 1. Visit **[deepresvalue.com](https://deepresvalue.com/)** and sign up
 2. Select your research mode (Academic / Mentor / Professional)
@@ -5283,6 +5423,9 @@ This repository contains the public documentation and product introduction for D
 | User Guide (中文) | [`docs/user-guide.zh.md`](docs/user-guide.zh.md) | 用户指南 |
 | User Guide (English) | [`docs/user-guide.en.md`](docs/user-guide.en.md) | User guide |
 | Getting Started | [`docs/getting-started/`](docs/getting-started/) | Setup, interface overview, quick start |
+| **Desktop Client** | [`docs/desktop/`](docs/desktop/) | 安装升级、本地执行与隐私、FAQ（中英双语） |
+| **Platform Architecture** | [`docs/architecture/`](docs/architecture/) | 对外平台架构：端形态、能力层、执行模型、数据与边界（中英双语） |
+| **Releases** | [`RELEASES.md`](RELEASES.md) | 版本索引、安装包大小与 SHA256 |
 | Features | [`docs/features/`](docs/features/) | Academic writing, data analysis, AIGC detection, etc. |
 | Account | [`docs/account/`](docs/account/) | Credits, ambassador, invites, settings |
 | Research Modes | [`docs/modes/`](docs/modes/) | Academic, Mentor, Professional modes |

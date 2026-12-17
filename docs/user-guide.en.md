@@ -66,13 +66,13 @@ All four compute kernels (Python / R / MATLAB-Octave / SPICE-ngspice) + Word / L
 
 When Focus Mode is enabled, AI first plans the complete execution strategy, gets your confirmation, then executes step by step. Every step is fully transparent and adjustable at any time.
 
-### ⚡ Three Performance Modes — Control Your Credits
+### ⚡ Fixed Ultimate Mode — Full Research Capability
 
-| Mode | Best For | Credit Cost |
-|------|----------|-------------|
-| ⚡ **Ultimate Mode** | Complex analysis, paper writing, mathematical modeling | Higher (full research capabilities) |
-| 🚀 **Performance Mode** | Daily Q&A, simple queries, brainstorming | Lower (~50% savings) |
-| 🪶 **Economy Mode** | Concept questions, casual chat | Lowest (pure conversation) |
+The platform **always uses Ultimate Mode**: every conversation runs with the full research specification and the complete toolset, suited to complex analysis, paper writing, and mathematical modeling.
+
+The input box no longer offers a tier switcher (Ultimate / Performance / Economy); there is nothing to choose. Credits are billed at the Ultimate tier.
+
+> This avoids quality differences caused by tier selection — every task runs at the platform's full capability.
 
 ---
 
@@ -175,15 +175,13 @@ Switch between **Mentor/Academic/Professional/General** conversation styles at a
 
 View all files associated with the current conversation — uploaded files and AI-generated outputs. Supports online preview and one-click download.
 
-### 5.6 Performance Mode ⚡
+### 5.6 Ultimate Mode ⚡
 
-Control credit consumption with three tiers:
+The platform **always uses Ultimate Mode**: the full research specification and the complete toolset, suited to complex analysis, paper writing, and mathematical modeling.
 
-| Mode | Best For | Credits |
-|------|----------|---------|
-| ⚡ **Ultimate** (default) | Complex analysis, papers, modeling | Baseline |
-| 🚀 **Performance** | Daily Q&A, simple analysis | ~50% savings |
-| 🪶 **Economy** | Concept Q&A, casual chat | Minimum |
+The input box no longer offers a tier switcher (Ultimate / Performance / Economy); every conversation runs at Ultimate Mode with nothing to choose.
+
+> 💡 Credits are billed at the Ultimate tier. Performance / Economy switching is not offered, avoiding quality differences caused by tier selection.
 
 ---
 

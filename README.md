@@ -118,7 +118,7 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
 
 ## Desktop Client
 
-**可选的原生桌面客户端（Windows x64）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
+**可选的原生桌面客户端（当前本仓库 GitHub Release：Windows x64）**：基于 Chromium 的原生窗口，复用网页端同一套实现，
 并额外提供一项网页端做不到的能力——**用户显式选择后，在本机原生执行任务**（处理本机文件、调用本机软件、
 使用本机环境变量），权限分成「只读 / 工作区读写 / 完全访问」三档，可随时取消。
 
@@ -127,22 +127,23 @@ Plug in your own LLM provider keys (DeepSeek, OpenAI, Qwen, or any OpenAI-compat
   &nbsp;·&nbsp;
   <a href="docs/architecture/platform.zh.md">平台架构</a>
   &nbsp;·&nbsp;
-  <a href="RELEASES.md">版本状态</a>
+  <a href="RELEASES.md">版本与校验</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82">下载 0.1.82</a>
 </p>
 
-> **发布状态**：桌面端安装包尚未在本仓库公开发布，因此这里不提供下载按钮。
-> 公开发布后会在 [RELEASES.md](RELEASES.md) 登记版本、大小与 SHA256。
+> **发布状态（2026-12-18）**：[GitHub Release v0.1.82](https://github.com/ZhangMochen1314/deepresvalue/releases/tag/v0.1.82) 已公开 **Windows x64 未签名压缩包** `DeepResValue-0.1.82-win64-unsigned.zip`（388,060,142 B），并附 `SHA256SUMS.txt`。版本、大小与 SHA256 见 [RELEASES.md](RELEASES.md)；其他平台（包括 macOS）的桌面端提供情况以[官网下载页](https://deepresvalue.com/download)实际显示为准。**无自动更新，安装前请先校验并彻底卸载旧版。**
 
 | 你需要什么 | 用哪个端 |
 |------------|----------|
 | 分析、写作、排版、文献检索 | 网页端（零安装，现在就能用） |
-| 原生窗口、系统通知、长时间任务 | 桌面端（待公开发布） |
+| 原生窗口、系统通知、长时间任务 | 桌面端（Windows x64 已可在 GitHub Release 下载；其他平台以官网为准） |
 | 处理本机文件、调用本机软件、内网资源 | 桌面端 + 显式选择「本机执行」 |
 | 手机上随手用 | 小程序端 / 手机浏览器 |
 
 - 默认**不在你的电脑上执行**任何任务；本机执行需要你在界面上主动选择。
 - 本机文件留在你的电脑上，**不是持久化数据**；正式交付物需回传云端才能跨设备查看。
-- 桌面端安装包未做代码签名，首次运行会有 SmartScreen 提示（说明见安装文档）。
+- 桌面端**未取得代码签名证书**，首次运行会有 SmartScreen 提示（确认 SHA256 后由你决定是否点「更多信息 → 仍要运行」）；没有自动更新或应用内自动升级。
 
 详细文档：[安装与升级](docs/desktop/install.zh.md) · [本地执行与隐私](docs/desktop/local-execution.zh.md) · [常见问题](docs/desktop/faq.zh.md)
 
